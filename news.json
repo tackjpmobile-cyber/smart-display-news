@@ -1,7 +1,28 @@
 {
   "theme": "生成AIの最新ニュース",
-  "updated_at": "2026-12-17T14:01:16.498956+00:00",
+  "updated_at": "2026-12-17T19:33:26.878564+00:00",
   "items": [
+    {
+      "title": "ローカルLLMで生成AIを“使う側”から“選び・活かす側”へ！1/12 ...",
+      "link": "https://prtimes.com/main/html/rd/p/000005297.000003670.html",
+      "source": "prtimes.com",
+      "pub_date": "Thu, 17 Dec 2026 11:30:00 GMT",
+      "body": "いいね！数を読み込み中です 株式会社クリーク･アンド･リバー社（C&R社）は2027年1月12日（火）、ローカルLLMの導入や活用方法について学ぶ無料のオンラインセミナー「 ローカルLLM導入・活用講座 ～生成AIを“使う側”から“選び・活かす側”へ 成果につながる環境構築と活用戦略～ 」を開催します。 ChatGPTやCopilotなどの生成AIが普及する一方で、機密情報の管理やコスト、カスタマイズ性の観点から、自社のPCやサーバー上でAIを動かす「ローカルLLM」への注目が高まっています。しかし、「どのモデルを選べばよいのか」「どの程度のPCやGPUが必要なのか」「仕事にどう活用できるのか」と悩む方も少なくありません。 本セミナーでは、ローカルLLMの基礎知識から、OllamaやLM Studioなどの主要ツール、Qwen、Gemma、Llama、DeepSeekといった代表的なモデルの特徴、GPUやハードウェアの選び方までをわかりやすく解説します。また、実際の動作デモを交えながら、モデルごとの性能や特性の違いを比較し、目的に合ったモデル選定や環境構築の考え方を紹介します。生成AI"
+    },
+    {
+      "title": "アンソロピック、Claudeのリセラープログラムを日本と韓国で開始 ...",
+      "link": "https://www.sbbit.jp/article/cont1/189382",
+      "source": "sbbit.jp",
+      "pub_date": "Thu, 17 Dec 2026 10:54:00 GMT",
+      "body": "アンソロピックは12月15日、Claudeを顧客へ販売し取引関係を担う「リセラープログラム」を日本と韓国で始めたと発表した。日本はクラスメソッド、KDDIアイレット、NEC、野村総合研究所、サーバーワークスの5社が参加する。企業は既存の取引先を通じ、自国の言語と通貨で、従来の契約を活用して導入できるという。"
+    },
+    {
+      "title": "2026年に「App Store」で最もダウンロードされたアプリは『ChatGPT』に",
+      "link": "https://realsound.jp/tech/2026/12/post-2616768.html",
+      "source": "realsound.jp",
+      "pub_date": "Thu, 17 Dec 2026 10:04:00 GMT",
+      "body": "Appleが、日本のiPhoneおよびiPadで今年最もダウンロードされた無料・有料のアプリとゲームをまとめた「2026年 App Store 年間トップランキング」を発表した。 すべてのランキングは、App Storeの「Today」タブで確認できる。あわせて、App Storeエディターが年間ランキングから見える今年の主要なトレンドをテーマ別に紹介している。 アプリでは、AIエージェントが年間を通じてランキング上位の常連となった。『ChatGPT』がiPhone・iPadの無料アプリでそれぞれ1位を獲得し、『Google Gemini』も両デバイスの無料アプリで2位に入った。トップ20圏外ながら『Claude』も多くのダウンロード数を記録しており、App Storeエディターは今年を生成AIツールの日常化を象徴する1年と振り返っている。 ゲームでは、世界的人気IPの記念イヤーにあたるタイトルが目立った。ポケモン30周年イヤーを飾った『Pokémon Champions』は、iPhone無料ゲームで3位にランクイン。他のプレイヤーとのバトルが楽しめるタイトルで、夏に開催された世界大会"
+    },
     {
       "title": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定",
       "link": "https://dc.watch.impress.co.jp/docs/news/2165643.html",
@@ -45,32 +66,11 @@
       "body": "ChatGPTのモバイル版では、サイドバーの「カスタマイズ」から「プラグイン」を開く。ウェブ版ではサイドバーから直接「プラグイン」を開ける。いずれも「PayPay」を検索して追加すると、チャット画面の「＋」ボタンから利用できるようになる。"
     },
     {
-      "title": "Claudeのアカウントで外部アプリにログイン、Anthropicが「Sign in with ...",
-      "link": "https://news.yahoo.co.jp/articles/3fbeaf1800ca9c15d5c88b261b5522f02bd3c4a3",
-      "source": "news.yahoo.co.jp",
-      "pub_date": "Thu, 17 Dec 2026 00:40:00 GMT",
-      "body": "（写真：TechnoEdge）（TechnoEdge） Anthropicは12月16日、Claudeのアカウントで外部のアプリやウェブサイト、Claude向けプラグインに新規登録・ログインできる機能「Sign in with Claude」をベータ版として公開しました。Free、Pro、Max、Ultra、Teamの各プランで利用できます。 【この記事の他の写真を見る】 Claudeは会話の流れで、文献データベースなど役立つプラグインを提案します。ただ、そのサービスのアカウントを持っていない利用者は、まず登録が必要でした。今回の機能では、Claudeのアカウントでその場で登録を済ませ、プラグインをClaudeに接続できます。対応するプラグインは、Airtable、Apollo、Clerk、Consensus、Descript、Evernote、Harvest、HyperFrames、Lucid、monday.com、Netlify、Runway、Sentry、Supabase、Supermetrics、Vercel、vidIQ、Webflow、Wix、WordPress.com、Za"
-    },
-    {
-      "title": "ローカルLLMで生成AIを“使う側”から“選び・活かす側”へ！1/12 ...",
-      "link": "https://prtimes.com/main/html/rd/p/000005297.000003670.html",
-      "source": "prtimes.com",
-      "pub_date": "Wed, 16 Dec 2026 21:30:00 GMT",
-      "body": "いいね！数を読み込み中です 株式会社クリーク･アンド･リバー社（C&R社）は2027年1月12日（火）、ローカルLLMの導入や活用方法について学ぶ無料のオンラインセミナー「 ローカルLLM導入・活用講座 ～生成AIを“使う側”から“選び・活かす側”へ 成果につながる環境構築と活用戦略～ 」を開催します。 ChatGPTやCopilotなどの生成AIが普及する一方で、機密情報の管理やコスト、カスタマイズ性の観点から、自社のPCやサーバー上でAIを動かす「ローカルLLM」への注目が高まっています。しかし、「どのモデルを選べばよいのか」「どの程度のPCやGPUが必要なのか」「仕事にどう活用できるのか」と悩む方も少なくありません。 本セミナーでは、ローカルLLMの基礎知識から、OllamaやLM Studioなどの主要ツール、Qwen、Gemma、Llama、DeepSeekといった代表的なモデルの特徴、GPUやハードウェアの選び方までをわかりやすく解説します。また、実際の動作デモを交えながら、モデルごとの性能や特性の違いを比較し、目的に合ったモデル選定や環境構築の考え方を紹介します。生成AI"
-    },
-    {
-      "title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
-      "link": "https://www.msn.com/ja-jp/technology/software/claude-for-outlook-%E6%AD%A3%E5%BC%8F%E6%8F%90%E4%BE%9B-excel-powerpoint-word%E3%81%A8%E5%87%BA%E3%81%9D%E3%82%8D%E3%81%86/ar-AA2jJcMj",
-      "source": "msn.com",
-      "pub_date": "Wed, 16 Dec 2026 21:29:09 GMT",
-      "body": "米Anthropicは12月16日、AIサービス「Claude」をMicrosoftのOutlook上で使えるアドイン「Claude for Outlook」を正式提供したと発表した。パブリックβから正式版に移行し、すべての有料プランで使える。"
-    },
-    {
-      "title": "「渋谷駅周辺で使えるクーポンを探して」ChatGPTでPayPayクーポンが ...",
-      "link": "https://www.msn.com/ja-jp/news/techandscience/%E6%B8%8B%E8%B0%B7%E9%A7%85%E5%91%A8%E8%BE%BA%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E3%82%AF%E3%83%BC%E3%83%9D%E3%83%B3%E3%82%92%E6%8E%A2%E3%81%97%E3%81%A6-chatgpt%E3%81%A7paypay%E3%82%AF%E3%83%BC%E3%83%9D%E3%83%B3%E3%81%8C%E7%8D%B2%E5%BE%97%E5%8F%AF%E8%83%BD%E3%81%AB/ar-AA2jK3ay",
-      "source": "msn.com",
-      "pub_date": "Wed, 16 Dec 2026 21:10:00 GMT",
-      "body": "PayPayは12月17日、OpenAIの「ChatGPT」上で、会話内容に沿ったPayPayクーポンを表示・獲得できるようになったことを公表した。"
+      "title": "ChatGPTに打ち明けた秘密はどこへ、個人情報蓄積で問われるOpenAIの ...",
+      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-17/TQ6WK0KK3NY800",
+      "source": "bloomberg.com",
+      "pub_date": "Wed, 16 Dec 2026 23:21:00 GMT",
+      "body": "インターネットが成熟するにつれ、私たちは日々のネット利用を支える巨大テクノロジー企業の行動パターンを理解するようになってきた。検索エンジンが利用者の入力するキーワードを追跡していることは知られている。SNSは利用者が何を好み、何を見ているかを把握し、そのデータを独自のアルゴリズムに取り込んで、サービスを使い続けるよう仕向ける。"
     }
   ]
 }
