@@ -1,6 +1,6 @@
 {
   "theme": "生成AIの最新ニュース",
-  "updated_at": "2026-12-19T16:39:23.974142+00:00",
+  "updated_at": "2026-12-19T20:03:18.003464+00:00",
   "items": [
     {
       "title": "アンソロピック、次期OpusでLLM事前学習の研究をブロック 公開 ...",
@@ -8,13 +8,6 @@
       "source": "sbbit.jp",
       "pub_date": "Sat, 19 Dec 2026 04:45:00 GMT",
       "body": "アンソロピックは12月18日、AI研究に対するClaudeの安全対策を拡大すると発表した。次期のOpusから、大規模言語モデル（LLM）の事前学習に関する研究でのClaudeの利用をブロックする。Claude Fable 5.2の公開以降は、一般向けモデルの学習でも、LLMの研究開発の能力向上を遅らせる調整をしているという。"
-    },
-    {
-      "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリ ...",
-      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/siri%E3%81%AB%E6%B1%82%E3%82%81%E3%81%A6%E3%81%84%E3%81%9F%E3%81%AE%E3%81%AF%E3%81%93%E3%82%8C%E3%81%AA%E3%82%93%E3%81%A7%E3%81%99%E3%81%91%E3%81%A9-chatgpt%E3%81%8Ciphone%E3%81%AE%E6%A8%99%E6%BA%96%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E9%80%A3%E6%90%BA/ar-AA2jVWbL",
-      "source": "msn.com",
-      "pub_date": "Sat, 19 Dec 2026 04:30:00 GMT",
-      "body": "OpenAIが12月18日に発表したiPhone連携機能により、ChatGPTからリマインダーやアラームなどの標準アプリを操作できるようになりました。 過去の会話からタスクを自動でリストアップして登録するなど、複数のアプリを横断した作業が可能になったんです。"
     },
     {
       "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2 ...",
@@ -28,11 +21,11 @@
       "link": "https://forbesjapan.com/articles/detail/109906",
       "source": "forbesjapan.com",
       "pub_date": "Sat, 19 Dec 2026 02:01:00 GMT",
-      "body": "「原点にかえる」。KPMGコンサルティング・佐渡誠が新中計に込めたコンサルの矜持 「本当にやりたいこと」を手放さない。インパクト100選出起業家2人が語る、社会的意義と収益性を両立させる方法 東京摩天楼、新しい靴と鞄かばん─連載 Forbes JAPAN CIRCLE 30 「特殊」を磨き、未来を照らす。 根本特殊化学が85年つないできた技術と挑戦 「信頼は、耕すべき土壌」問い、確かめ、直せる社会へ 「インターネットに信頼を取り戻す」人を信じる想いを社会の仕組みに 「いくら使うか」ではなく「どう判断するか」。NTTドコモビジネス・PwCが語る、マーケティング投資の判断軸 承継の先の持続的な成長を描く オリックスが現場常駐型PMIで導く「自走と成長」 日本の基幹産業へ成長するコンテンツ産業の羅針盤 Forbes JAPAN別冊 『WHERE THE IP BOOSTS』12月15日発売 居心地の良さにとどまらず、世界で戦う姿勢を取り戻せ。NTT佐々木副社長とAKKODiS伊佐COOが語る「日本の現場力」の可能性 1日2万円の下請けから、来期売上高18億円へ。30歳の経営者が実践する「人へ"
+      "body": "「いくら使うか」ではなく「どう判断するか」。NTTドコモビジネス・PwCが語る、マーケティング投資の判断軸 デジタルが支える土台の上で「思想で遊ぶ」──菓子司「九九九」とアドビが考える、職人の感覚を受け継ぐ方法 AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材 日本が切り拓く1.7兆ドルの成長機会 マッキンゼーが提言する「5つのシフト」 日本の基幹産業へ成長するコンテンツ産業の羅針盤 Forbes JAPAN別冊 『WHERE THE IP BOOSTS』12月15日発売 「インターネットに信頼を取り戻す」人を信じる想いを社会の仕組みに “レーサー経営者”ができるまで ルーフを成長へ導いた挑戦と決断 寝そべって聴くオーケストラが10万人動員を達成――マーケティング支援企業indiが事業に挑むワケ 「業務の効率化」を超え「経営の機動力」へ──GenerativeXが語る製薬企業のAI経営 「大局的にものを考えられる経済人を育てる」。川邊健太郎と語る、さくら政経塾開塾の背景 「特殊」を磨き、未来を照らす。 根本特殊化学が85年つないできた技術と挑戦 市場規模の"
     },
     {
       "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
-      "link": "https://www.msn.com/ja-jp/news/other/chatgpt%E3%81%8C%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B%E6%96%B0ui-skydive-%E3%81%8Cwindows%E3%81%AB%E5%AF%BE%E5%BF%9C/ar-AA2jV3UV",
+      "link": "https://www.msn.com/ja-jp/technology/software/chatgpt%E3%81%8C%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B%E6%96%B0ui-skydive-%E3%81%8Cwindows%E3%81%AB%E5%AF%BE%E5%BF%9C/ar-AA2jV3UV",
       "source": "msn.com",
       "pub_date": "Sat, 19 Dec 2026 01:30:00 GMT",
       "body": "OpenAIは、音声でコンピューターを操作できる新インターフェース「Skydive」をWindowsのChatGPTデスクトップアプリで提供開始した。15日にMac版のアプリを発表していたが、Windowsでも利用可能となった。 対応プランは、欧州経済領域(EEA)、英国、スイス以外のすべてのProユーザー(月額16,800円～)と、Business ..."
@@ -45,18 +38,18 @@
       "body": "今回のルールのポイントは、AnthropicがClaudeの能力を完全に封印するわけではないことです。 社内の研究チームは、引き続き同じ研究を続けられます。 違いは「外部の誰でも使える形でその知見が広まるかどうか」にあります。 Anthropicとしては、自社の管理下であれば検証と安全対策を取りながら研究を進められますが、世界中の誰もが同じ知見にアクセスできる状態は制御が難しい、という理屈のようです。 今回の発表は唐突に出てきたものではありません。 Anthropicは2026年11月30日、CEOのダリオ・アモデイ氏名義のエッセイで、次世代の主力モデルの事前学習の開始時期を、当初の11月から1月へと6週間以上先送りすることをすでに明らかにしていました。 狙いは、モデルの重み（AIの学習結果そのもの）を外部に盗まれないようにするセキュリティ強化と、アライメント（AIの行動を人間の意図に沿わせること）の底上げです。 さらに、フロンティアモデル（各社が今出せる最も高性能なモデル）の学習が完了してから14日間は、そのモデル自身を「次世代AIの能力を伸ばす研究」には使わない、という試験的なルー"
     },
     {
+      "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリ ...",
+      "link": "https://www.gizmodo.jp/article/2612-chatgpt-iphone-integration/",
+      "source": "gizmodo.jp",
+      "pub_date": "Fri, 18 Dec 2026 23:30:00 GMT",
+      "body": "Image: ChatGPT あれ、これってずっとAppleのAIにやってほしかったことでは？ OpenAIが12月18日（日本時間）、ChatGPTとiPhoneの連携機能を発表しました。Apple Watchとdotsの連携も可能になったそう。 Now, your dot and ChatGPT can connect to apps on your iPhone, starting with Reminders, Home, Contacts, and Alarms. Ask your dot to add something to your grocery list, turn on the lights on your way home, update a contact, or set an alarm (or many…) for your early flight. https://t.co/6W4XH9DWQ3 今回対応したのは、 リマインダー、連絡先、ホーム、アラーム の4つ。ChatGPTや、ChatGPT内のパーソナルAIエージェント「dot」から操作できるよう"
+    },
+    {
       "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっと ...",
       "link": "https://www.msn.com/ja-jp/entertainment/music/claude%E3%81%AB3%E4%B8%872000%E4%BB%B6%E3%81%AE%E9%9F%B3%E6%A5%BD%E5%86%8D%E7%94%9F%E5%B1%A5%E6%AD%B4%E3%82%92%E6%B8%A1%E3%81%97%E3%81%9F%E3%82%89-%E8%87%AA%E5%88%86%E3%81%AE%E5%A5%BD%E3%81%BF%E3%81%8C%E3%82%82%E3%81%A3%E3%81%A8%E3%82%88%E3%81%8F%E3%82%8F%E3%81%8B%E3%81%A3%E3%81%9F/ar-AA2jUHnG",
       "source": "msn.com",
       "pub_date": "Fri, 18 Dec 2026 23:00:00 GMT",
       "body": "3年分のLast.fmの再生履歴3万2000件超をClaude Codeに読み込ませ、Remotionと組み合わせて独自の音楽振り返り動画を作成しました。"
-    },
-    {
-      "title": "グーグル・クラウド、ChatGPT WorkのData agentにLooker接続 行単位の権限 ...",
-      "link": "https://www.sbbit.jp/article/cont1/189451",
-      "source": "sbbit.jp",
-      "pub_date": "Fri, 18 Dec 2026 22:45:00 GMT",
-      "body": "グーグル・クラウドは12月19日、BI基盤「Looker」のプラグインを、OpenAIの「ChatGPT Work」に搭載されたデータ分析エージェント「Data agent」向けに提供すると発表した。Looker管理のMCPサーバーを経由し、LookMLで定義した指標にもとづく自然言語での分析を、既存の行レベルのアクセス制御を保ったまま実現するという。"
     },
     {
       "title": "OpenAI、Intel Mac向けChatGPTアプリとCodex開発ツールのサポート終了 2027 ...",
@@ -71,6 +64,13 @@
       "source": "hashout.jp",
       "pub_date": "Fri, 18 Dec 2026 16:00:00 GMT",
       "body": "スマホのカメラを家具の組み立て説明書に向けると、AIが手順を教えてくれる。 壊れた家電の中を見せると、原因を一緒に探してくれる——そんな使い方が、ChatGPTで現実のものになりました。 OpenAIが新しい音声AI「GPT-Live-1.2」を発表し、これまで声だけだったやり取りに、カメラ映像を加えたのです。 ただし、この新機能、すべてのユーザーが同じように使えるわけではありません。 この記事では、何ができるようになったのか、そして誰が対象外なのかを整理します。 先に結論をまとめると： – OpenAIは2026年12月18日、音声AI「GPT-Live-1.2」を発表しました。 これまでの「聞く・話す」に加えて、カメラ映像を見ながら会話できるようになります – 家具の組み立てや故障したものの確認、看板・メニューの翻訳などに使えるとされていますが、見間違いなどの誤りはまだ残っています – カメラ・画面共有機能が使えるのはPlus以上の有料プランのみで、無料・Goプランは機能を絞った軽量版が割り当てられます OpenAIは2026年12月18日、ChatGPTの音声AIモデル「GPT-"
+    },
+    {
+      "title": "ChatGPT、カメラと画面を見ながら会話 「GPT-Live-1.2」、無料とGoは音声 ...",
+      "link": "https://innovatopia.jp/ai/ai-news/123271/",
+      "source": "innovatopia.jp",
+      "pub_date": "Fri, 18 Dec 2026 14:50:00 GMT",
+      "body": "端末についても条件があります。映像と画面共有は、iOSとAndroidのChatGPTアプリで、バージョン1.2026.314以降が必要です。AndroidのWork画面では1.2026.335以降とされています。一方、Web、デスクトップ、Codex、dotsとの通話では、映像も画面共有も使えません。ヘルプによると、一部の利用者は、共有を始めたときに自動でAdvanced Voice（従来の音声）が使われ、共有をやめると音声がLiveに戻ることがあります。Advanced Voiceは12月11日に設定の選択肢から外れたと、ヘルプは説明しています。 利用枠については、ヘルプに「映像をオンにしても、Plus、Pro、Businessの枠の減り方は変わらない」とあります。一方で、映像と画面共有には別の上限がある場合があり、上限に達しても音声は続けられることがある、とも書かれています。共通の枠の残りは、設定の「使用状況」で確かめられます。割合の表示から、話せる分数は分からないと、ヘルプは注意しています。映像と画面共有の別の上限の残りを確かめる方法は、確認できませんでした。 使い方 音声の会"
     }
   ]
 }
