@@ -1,27 +1,41 @@
 {
   "theme": "生成AIの最新ニュース",
-  "updated_at": "2026-12-19T11:48:39.404144+00:00",
+  "updated_at": "2026-12-19T16:39:23.974142+00:00",
   "items": [
+    {
+      "title": "アンソロピック、次期OpusでLLM事前学習の研究をブロック 公開 ...",
+      "link": "https://www.sbbit.jp/article/cont1/189459",
+      "source": "sbbit.jp",
+      "pub_date": "Sat, 19 Dec 2026 04:45:00 GMT",
+      "body": "アンソロピックは12月18日、AI研究に対するClaudeの安全対策を拡大すると発表した。次期のOpusから、大規模言語モデル（LLM）の事前学習に関する研究でのClaudeの利用をブロックする。Claude Fable 5.2の公開以降は、一般向けモデルの学習でも、LLMの研究開発の能力向上を遅らせる調整をしているという。"
+    },
+    {
+      "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリ ...",
+      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/siri%E3%81%AB%E6%B1%82%E3%82%81%E3%81%A6%E3%81%84%E3%81%9F%E3%81%AE%E3%81%AF%E3%81%93%E3%82%8C%E3%81%AA%E3%82%93%E3%81%A7%E3%81%99%E3%81%91%E3%81%A9-chatgpt%E3%81%8Ciphone%E3%81%AE%E6%A8%99%E6%BA%96%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E9%80%A3%E6%90%BA/ar-AA2jVWbL",
+      "source": "msn.com",
+      "pub_date": "Sat, 19 Dec 2026 04:30:00 GMT",
+      "body": "OpenAIが12月18日に発表したiPhone連携機能により、ChatGPTからリマインダーやアラームなどの標準アプリを操作できるようになりました。 過去の会話からタスクを自動でリストアップして登録するなど、複数のアプリを横断した作業が可能になったんです。"
+    },
+    {
+      "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2 ...",
+      "link": "https://news.yahoo.co.jp/articles/3b67ad9f538b332f270558fa1fd02d206956a28c",
+      "source": "news.yahoo.co.jp",
+      "pub_date": "Sat, 19 Dec 2026 02:30:00 GMT",
+      "body": "写真：窓の杜（株式会社インプレス） 米OpenAIは12月18日（現地時間）、新しい音声モデル「GPT-Live-1.2」を発表した。全二重（フルデュプレックス）のビデオにネイティブ対応しており、聞く・話す・見るを同時にこなせるのが特徴。同日より、「ChatGPT」や「Codex」、「dots」のPlus/Pro/Business/Enterpriseユーザー向けにデフォルトの音声モデルとして提供されている。開発者は「OpenAI API」からも利用可能。 【画像】ライブ映像ベンチマークの比較（OpenAI公表資料より。評価条件が異なる項目を含む） 「GPT-Live」シリーズは、“聞きながら話せる”音声モデル。2026年7月に登場した「GPT-Live-1」で全二重の音声アーキテクチャが導入され、10月の「GPT-Live-1.1」では訛り（アクセント）の改善や新しい声の追加が行われた。ただし、これまではビデオや画面共有に対応しておらず、これらが必要な場合は従来の「高度な音声モード」が用いられていた。 今回の「GPT-Live-1.2」では、この全二重の設計がライブ映像にも拡張。音声"
+    },
     {
       "title": "デスクトップ版Claude、ほぼすべてのアプリで音声入力できる ...",
       "link": "https://forbesjapan.com/articles/detail/109906",
       "source": "forbesjapan.com",
       "pub_date": "Sat, 19 Dec 2026 02:01:00 GMT",
-      "body": "クイックライトはClaudeのデスクトップアプリで利用できる。ウェブブラウザーやメールソフト、Slack、Microsoft Teamsといった業務用アプリを含め、パソコン上のほぼすべてのアプリに音声で文章を入力できる。ただし、パスワード入力欄やターミナル（コマンドを入力する画面）では利用できない。"
+      "body": "「原点にかえる」。KPMGコンサルティング・佐渡誠が新中計に込めたコンサルの矜持 「本当にやりたいこと」を手放さない。インパクト100選出起業家2人が語る、社会的意義と収益性を両立させる方法 東京摩天楼、新しい靴と鞄かばん─連載 Forbes JAPAN CIRCLE 30 「特殊」を磨き、未来を照らす。 根本特殊化学が85年つないできた技術と挑戦 「信頼は、耕すべき土壌」問い、確かめ、直せる社会へ 「インターネットに信頼を取り戻す」人を信じる想いを社会の仕組みに 「いくら使うか」ではなく「どう判断するか」。NTTドコモビジネス・PwCが語る、マーケティング投資の判断軸 承継の先の持続的な成長を描く オリックスが現場常駐型PMIで導く「自走と成長」 日本の基幹産業へ成長するコンテンツ産業の羅針盤 Forbes JAPAN別冊 『WHERE THE IP BOOSTS』12月15日発売 居心地の良さにとどまらず、世界で戦う姿勢を取り戻せ。NTT佐々木副社長とAKKODiS伊佐COOが語る「日本の現場力」の可能性 1日2万円の下請けから、来期売上高18億円へ。30歳の経営者が実践する「人へ"
     },
     {
-      "title": "屋外でバイクを修理中 小さなネジが砂利に紛れて見つからない ...",
-      "link": "https://news.yahoo.co.jp/articles/fc342ae9910e57b6a2039cd0ca34bd5b281d6b4e",
-      "source": "news.yahoo.co.jp",
-      "pub_date": "Sat, 19 Dec 2026 01:00:00 GMT",
-      "body": "この画像のどこかにネジが（Redmanさん提供）（まいどなニュース） 草原で四葉のクローバーを探すように、広い場所から小さなものを探し出すのは至難の業といえるでしょう。このような「困難な探しもの」を生成AIの力で解決した人がいるようです。 【写真】ちょっと拡大したら分かりやすい？ Redmanさんがおこなったのは、砂利に紛れた小さなネジ探しでした。これをX（旧Twitter）の生成AIサービス『Grok』にやってもらうため、砂利の写真をアップロードして「この写真からネジを探して」と指示したようです。するとGrokはすぐにネジを見つけ出しました。この出来事をRedmanさんはXで「Grokくん落として見つからないネジを見つけてくれる」と投稿しました。この投稿は388万回以上閲覧され、2.2万いいねを獲得し、注目を集めています。 ネットユーザーからは「この使い方は考えた事無かった！ 」「やっとウォーリーみつけられる！」「丸で囲んでって言ったらやってくれた」など、さまざまな声があがっています。では、どうして生成AIに探し物をしてもらおうと思ったのでしょうか。投稿者のRedmanさんに話を聞き"
-    },
-    {
-      "title": "OpenAI、マーケ業務向け「ChatGPT for Marketing」 Canvaなど連携し計画から ...",
-      "link": "https://news.yahoo.co.jp/articles/407f47b6e92e0b2a49b32cbbf3be5228a1f40766",
-      "source": "news.yahoo.co.jp",
-      "pub_date": "Sat, 19 Dec 2026 00:55:00 GMT",
-      "body": "「ChatGPT for Marketing」の発表ページの画像（出典：OpenAI）（ビジネス+IT） OpenAIは12月18日、マーケティング業務向けの新機能「ChatGPT for Marketing」を発表した。新しいプラグインでChatGPTにCanva、Figma、HubSpotなど多数のツールをつなぎ、ブランド指針や顧客調査、過去のキャンペーンを踏まえて計画から効果測定まで進められるという。提供はプランや地域などで異なる。 【画像解説と記事全文はこちら】ChatGPT for Marketingの業務別の連携先 OpenAIは12月18日、マーケティング担当者向けの新機能「ChatGPT for Marketing」を発表した。ChatGPTに追加する「Marketing」プラグインが中核で、普段使っているツールとChatGPTをつなぎ、顧客調査、ブランドガイドライン、過去のキャンペーンを踏まえて、次のキャンペーンの計画、制作、効果測定を進められるようにするという。 OpenAIは発表で、マーケターは予算や人手に合わせて、企画書を書く前から野心を削ってきたと指摘した。チ"
+      "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
+      "link": "https://www.msn.com/ja-jp/news/other/chatgpt%E3%81%8C%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B%E6%96%B0ui-skydive-%E3%81%8Cwindows%E3%81%AB%E5%AF%BE%E5%BF%9C/ar-AA2jV3UV",
+      "source": "msn.com",
+      "pub_date": "Sat, 19 Dec 2026 01:30:00 GMT",
+      "body": "OpenAIは、音声でコンピューターを操作できる新インターフェース「Skydive」をWindowsのChatGPTデスクトップアプリで提供開始した。15日にMac版のアプリを発表していたが、Windowsでも利用可能となった。 対応プランは、欧州経済領域(EEA)、英国、スイス以外のすべてのProユーザー(月額16,800円～)と、Business ..."
     },
     {
       "title": "ClaudeがAIの作り方を教えてくれなくなる――Anthropicが次期Opusに課す ...",
@@ -32,7 +46,7 @@
     },
     {
       "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっと ...",
-      "link": "https://www.msn.com/ja-jp/news/other/claude%E3%81%AB3%E4%B8%872000%E4%BB%B6%E3%81%AE%E9%9F%B3%E6%A5%BD%E5%86%8D%E7%94%9F%E5%B1%A5%E6%AD%B4%E3%82%92%E6%B8%A1%E3%81%97%E3%81%9F%E3%82%89-%E8%87%AA%E5%88%86%E3%81%AE%E5%A5%BD%E3%81%BF%E3%81%8C%E3%82%82%E3%81%A3%E3%81%A8%E3%82%88%E3%81%8F%E3%82%8F%E3%81%8B%E3%81%A3%E3%81%9F/ar-AA2jUHnG",
+      "link": "https://www.msn.com/ja-jp/entertainment/music/claude%E3%81%AB3%E4%B8%872000%E4%BB%B6%E3%81%AE%E9%9F%B3%E6%A5%BD%E5%86%8D%E7%94%9F%E5%B1%A5%E6%AD%B4%E3%82%92%E6%B8%A1%E3%81%97%E3%81%9F%E3%82%89-%E8%87%AA%E5%88%86%E3%81%AE%E5%A5%BD%E3%81%BF%E3%81%8C%E3%82%82%E3%81%A3%E3%81%A8%E3%82%88%E3%81%8F%E3%82%8F%E3%81%8B%E3%81%A3%E3%81%9F/ar-AA2jUHnG",
       "source": "msn.com",
       "pub_date": "Fri, 18 Dec 2026 23:00:00 GMT",
       "body": "3年分のLast.fmの再生履歴3万2000件超をClaude Codeに読み込ませ、Remotionと組み合わせて独自の音楽振り返り動画を作成しました。"
@@ -45,32 +59,18 @@
       "body": "グーグル・クラウドは12月19日、BI基盤「Looker」のプラグインを、OpenAIの「ChatGPT Work」に搭載されたデータ分析エージェント「Data agent」向けに提供すると発表した。Looker管理のMCPサーバーを経由し、LookMLで定義した指標にもとづく自然言語での分析を、既存の行レベルのアクセス制御を保ったまま実現するという。"
     },
     {
-      "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2 ...",
-      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/chatgpt-%E3%81%8C%E3%82%B9%E3%83%9E%E3%83%9B%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%B6%8A%E3%81%97%E3%81%AB%E5%91%A8%E3%82%8A%E3%82%92%E8%A6%8B%E3%81%A6%E5%8A%A9%E8%A8%80-gpt-live-1-2-%E3%81%8C%E7%99%BB%E5%A0%B4-%E8%81%9E%E3%81%8F-%E8%A9%B1%E3%81%99-%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AA%E3%81%8F-%E8%A6%8B%E3%82%8B-%E3%81%BE%E3%81%A7%E5%90%8C%E6%99%82%E3%81%AB%E3%81%93%E3%81%AA%E3%81%99%E5%85%A8%E4%BA%8C%E9%87%8D%E3%81%AE%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%87%E3%83%AB/ar-AA2jUy1Y",
-      "source": "msn.com",
-      "pub_date": "Fri, 18 Dec 2026 20:06:45 GMT",
-      "body": "米OpenAIは12月18日（現地時間）、新しい音声モデル「GPT-Live-1.2」を発表した。全二重（フルデュプレックス）のビデオにネイティブ対応しており、聞く・話す・見るを同時にこなせるのが特徴。同日より、「ChatGPT」や「Codex」、「dots」のPlus/Pro/Business/Enterpriseユーザー向けにデフォルトの音声モデルとして ..."
+      "title": "OpenAI、Intel Mac向けChatGPTアプリとCodex開発ツールのサポート終了 2027 ...",
+      "link": "https://japan.cnet.com/article/35256634/",
+      "source": "japan.cnet.com",
+      "pub_date": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "body": "OpenAIの 公式ヘルプ によると、Intel Macでも通常のチャットには引き続きウェブ版のChatGPTを使える。ただし、Mac上だけで実行したタスクを再び開くには、そのMacのデスクトップアプリが必要だ。 Codexで対象となるのは、コマンドを入力して使う「Codex CLI」（「codex exec」を含む）と、統合開発環境（IDE）向けの拡張機能。企業や教育機関が管理するIntel Macも今回のサポート終了の対象となる。 米Appleが「macOS 27」で自社製チップ「Appleシリコン」を必須としたのに合わせ、OpenAIもAppleシリコン搭載機に開発と動作検証を集中させる。Intel Macの利用者が引き続きmacOSで公式サポートを受けるには、Appleシリコン搭載機に移行する必要がある。 自分のMacが対象かどうかは、画面左上のAppleメニューから「このMacについて」を開くと確認できる。「プロセッサ」欄にインテル製プロセッサーの名前があれば対象で、「チップ」欄にAppleのチップ名があればAppleシリコン搭載機だ。 Appleシリコン搭載機でIntel版"
     },
     {
-      "title": "AIが科学的発見の担い手に？：Claudeが発見した数万件の仮説を公開",
-      "link": "https://agora-web.jp/archives/261219033027.html",
-      "source": "agora-web.jp",
-      "pub_date": "Fri, 18 Dec 2026 18:59:00 GMT",
-      "body": "ホーム IT AI AIが科学的発見の担い手に？：Claudeが発見した数万件の仮説を公開 東 慎太郎 2026.12.19 17:00 X Facebook はてブ LINE AI 米AI開発企業アンソロピックは、同社のAIモデル「Claude」を活用して生命科学分野で発見した数万件の研究仮説を公開する取り組み「Claude Conjectures」を発表した。科学者による仮説の検証を促すため、最大1億ドルの助成金とClaudeの利用クレジットを提供することも明らかにした。 アモデイ氏は12月19日、自身の X への投稿で、AIによって科学研究のあり方が変わり始めていると指摘した。同氏はかつて生物学の分野で働いていた経験を振り返り、科学者が収集した膨大な生物学的データからパターンを見つけ出す能力が高まれば、研究は大きく進展するはずだと考えていたという。 In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting"
-    },
-    {
-      "title": "Apple WatchでChatGPTの「dot」と音声で対話 iPhoneを家に置いたままでOK",
-      "link": "https://www.msn.com/ja-jp/news/other/apple-watch%E3%81%A7chatgpt%E3%81%AE-dot-%E3%81%A8%E9%9F%B3%E5%A3%B0%E3%81%A7%E5%AF%BE%E8%A9%B1-iphone%E3%82%92%E5%AE%B6%E3%81%AB%E7%BD%AE%E3%81%84%E3%81%9F%E3%81%BE%E3%81%BE%E3%81%A7ok/ar-AA2jUxoQ",
-      "source": "msn.com",
-      "pub_date": "Fri, 18 Dec 2026 18:30:00 GMT",
-      "body": "米OpenAIは12月17日（現地時間）、Apple WatchでChatGPTのAIアシスタント「dot」と音声対話やメッセージのやり取りができるようになったと発表した。iPhoneを使ってサインインした後は、Apple WatchがWi-Fiか携帯電話回線につながっていれば、iPhoneを家に置いたままでも使える。"
-    },
-    {
-      "title": "Claudeがメールから2段階認証コードを探し、承認後に入力 正式提供",
-      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/claude%E3%81%8C%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%8B%E3%82%892%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%8E%A2%E3%81%97-%E6%89%BF%E8%AA%8D%E5%BE%8C%E3%81%AB%E5%85%A5%E5%8A%9B-%E6%AD%A3%E5%BC%8F%E6%8F%90%E4%BE%9B/ar-AA2jTXB8",
-      "source": "msn.com",
-      "pub_date": "Fri, 18 Dec 2026 17:15:00 GMT",
-      "body": "米Anthropicは12月18日（現地時間）、AI「Claude」がメールなどから2段階認証コードを探し出し、利用者の承認を得てウェブサイトに入力する機能を「Team」プランで正式に提供し始めたと発表した。"
+      "title": "ChatGPTの音声AIがついにカメラ対応、GPT-Live-1.2は無料プランには一部 ...",
+      "link": "https://hashout.jp/ai/15917/",
+      "source": "hashout.jp",
+      "pub_date": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "body": "スマホのカメラを家具の組み立て説明書に向けると、AIが手順を教えてくれる。 壊れた家電の中を見せると、原因を一緒に探してくれる——そんな使い方が、ChatGPTで現実のものになりました。 OpenAIが新しい音声AI「GPT-Live-1.2」を発表し、これまで声だけだったやり取りに、カメラ映像を加えたのです。 ただし、この新機能、すべてのユーザーが同じように使えるわけではありません。 この記事では、何ができるようになったのか、そして誰が対象外なのかを整理します。 先に結論をまとめると： – OpenAIは2026年12月18日、音声AI「GPT-Live-1.2」を発表しました。 これまでの「聞く・話す」に加えて、カメラ映像を見ながら会話できるようになります – 家具の組み立てや故障したものの確認、看板・メニューの翻訳などに使えるとされていますが、見間違いなどの誤りはまだ残っています – カメラ・画面共有機能が使えるのはPlus以上の有料プランのみで、無料・Goプランは機能を絞った軽量版が割り当てられます OpenAIは2026年12月18日、ChatGPTの音声AIモデル「GPT-"
     }
   ]
 }
