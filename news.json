@@ -1,20 +1,69 @@
 {
   "theme": "生成AIの最新ニュース",
-  "updated_at": "2026-12-19T23:45:08.468730+00:00",
+  "updated_at": "2026-12-20T03:59:29.107354+00:00",
   "items": [
     {
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争 ...",
-      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/anthropic-claude-%E3%81%AB%E3%82%88%E3%82%8Bllm%E7%A0%94%E7%A9%B6%E3%82%92%E5%88%B6%E9%99%90%E3%81%B8-%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96-%E3%82%92%E5%B7%A1%E3%82%8A%E7%AB%B6%E4%BA%89%E9%98%BB%E5%AE%B3%E3%81%A8%E3%81%AE%E6%89%B9%E5%88%A4%E3%82%82/ar-AA2jWxwx",
+      "title": "「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的 ...",
+      "link": "https://news.yahoo.co.jp/articles/bb9a212add7d0e4b66a47d86dbfff0543a4b7447",
+      "source": "news.yahoo.co.jp",
+      "pub_date": "Sat, 19 Dec 2026 19:58:00 GMT",
+      "body": "Anthropicのロゴ（Anthropic） 米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対象外だ。 【記事内のすべての画像を見る】 Anthropicが警戒するのは、AIが効率のよい学習方法を見つけ、その方法で開発した高性能なAIが、さらに優れた学習方法を見つけるという連鎖だ。これを繰り返すうちに、人間が開発の過程を把握できず、制御もできなくなる恐れがあるという。 同社によると、こうした手法は論文やソースコードを通じて世界中に広がり、一度出回ると回収できない。一方、社内で見つけた手法なら、外部に漏れないよう管理し、新しいAIの安全性を確かめながら開発のペースを調整できる。自社の研究用AIに同じ制限を設けないのはこのためだと同社は説明している。 背景には、米中のAI開発競争もある。Anthropicは2月、中国のA"
+    },
+    {
+      "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは",
+      "link": "https://www.msn.com/ja-jp/entertainment/%E5%85%A8%E8%88%AC/%E8%A8%80%E8%91%89%E3%81%A7%E6%8C%87%E7%A4%BA%E3%81%97%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E4%BD%BF%E3%81%88%E3%82%8B%E7%94%9F%E6%88%90ai-%E9%9F%B3%E6%A5%BD%E7%94%9F%E6%88%90ai-suno-%E3%81%AE%E6%96%B0%E6%A9%9F%E8%83%BD%E3%81%A8%E3%81%AF/ar-AA2jXzki",
       "source": "msn.com",
-      "pub_date": "Sat, 19 Dec 2026 14:33:53 GMT",
-      "body": "米Anthropicは12月18日（現地時間）、AI研究における「Claude」の利用に関する安全対策を拡大すると発表した。次期「Claude ..."
+      "pub_date": "Sat, 19 Dec 2026 19:00:00 GMT",
+      "body": "音楽生成AI「Suno」に、プロンプト不要の新機能「Spin」が登場。曲を聴きながら楽器やテンポ、ボーカルなどを選ぶと、次の曲に反映される。音楽の知識がなくても、自分好みの曲づくりを楽しめそうだ。"
+    },
+    {
+      "title": "OpenAI、ChatGPTのApple Watchアプリを公開 AIエージェント「dot」と手首 ...",
+      "link": "https://www.smartwatchlife.jp/109059/",
+      "source": "smartwatchlife.jp",
+      "pub_date": "Sat, 19 Dec 2026 16:00:00 GMT",
+      "body": "Apple Watch用のアプリは、iPhone版のChatGPTに同梱されています。そのため、アカウントが条件を満たしていなくても時計側に出てくることがある、とOpenAIは断っていました。 時計に出てこないときは、iPhoneのWatchアプリで「マイウォッチ」から「アプリ」へ進み、「利用可能なアプリ」のChatGPTの横にある「インストール」を選びます。 サインインは時計側で「iPhoneでサインイン」を選び、iPhoneでリクエストを承認する手順。 なお、ワークスペースの選択を求められたら、dotを使っているほうを選びます。 Apple Watchのセルラー契約は要りません。iPhone経由でもWi-Fiでもつながります。 いちどサインインしてしまえば、iPhoneが手元になくてもメッセージの送信とアプリ内の音声通話ができる仕組み。Wi-Fiかセルラーにつながっていることが条件です。 ひとつ気をつけたいのが通知です。Apple Watchの通知はiPhoneのミラーリングなので、 ペアリングしたiPhoneがオンラインでないと、時計が自前で通信していても通知は届きません。 それ"
+    },
+    {
+      "title": "Apple WatchにAIアプリが6週間で4本 ChatGPT・Claude・Grok Bot・Museの違いを ...",
+      "link": "https://www.smartwatchlife.jp/109062/",
+      "source": "smartwatchlife.jp",
+      "pub_date": "Sat, 19 Dec 2026 16:00:00 GMT",
+      "body": "Anthropicのアプリは12月1日（現地時間）に登場。開くと最近のチャットの一覧と、新規セッションのボタンが並びます。 便利なのは続きから入れることです。Macで作った練習計画をそのまま手首で開き、今日の距離を声で聞けます。 プランの条件がいちばんゆるいのもこのアプリで、Free・Pro・Max・Ultra・Team・Enterpriseのすべてで使えます。Enterpriseだけは提供開始時点で既定がオフで、管理者が有効にする形。 サインインは自動。ただし約14日ごとに、iPhoneを近くに置き直す必要があります。 なお、位置情報・カレンダー・リマインダーは、iPhone側の設定しだいで読ませることもできます。ただし手首から予定やリマインダーを作ったり直したりはできません。 xAIのほうは、iPhoneにGrokを入れていても別途「Grok Bot」をダウンロードする必要があります。 Apple Watchへの対応 は12月10日（現地時間）でした。 使い方は、アプリを開いて左下の電話アイコンをタップするだけ。 話した答えが文字でも出るので、聞き取りづらい場所でも追える作り。 そ"
+    },
+    {
+      "title": "「Claude」の表計算、無料版にも 関数は「やりたいこと」を言葉で ...",
+      "link": "https://japan.cnet.com/article/35256656/",
+      "source": "japan.cnet.com",
+      "pub_date": "Sat, 19 Dec 2026 16:00:00 GMT",
+      "body": "お気に入りに追加 4X ID ログイン 新規登録 FAQ Myページ ログアウト FAQ 新着 カテゴリ AI モビリティ 働き方 フード ヘルスケア 金融 地域創生 不動産 宇宙 製品・サービス アップルセンター 深掘り 解説 インタビュー 特集・連載 Newsletter登録 企業情報センター プレスリリース イベント情報 関連サイト 4X ZDNET Japan Tetsudo.com 朝日新聞 CNET各国版 United States France Germany Korea ログイン 新規登録 FAQ Myページ ログアウト FAQ 新着 人気 お気に入りに追加 CNET Japan > ニュース > 製品・サービス 「Claude」の表計算、無料版にも 関数は「やりたいこと」を言葉で伝えればOK CNET Japan Staff 2026年12月20日 09時01分 ポスト 一覧 note テキスト HTML 電子書籍 PDF テキスト 電子書籍 PDF"
+    },
+    {
+      "title": "Google DeepMindの安全研究責任者が「AI版チェルノブイリ」を警告して ...",
+      "link": "https://mashdigi.com/intl/ja/google-deepmind-anthropic-claude-ai-safety/",
+      "source": "mashdigi.com",
+      "pub_date": "Sat, 19 Dec 2026 16:00:00 GMT",
+      "body": "註： チェルノブイリとは、1986年4月26日未明1時23分に当時のソ連ウクライナ・プリピヤツ近郊のチェルノブイリ原子力発電所4号炉で発生した爆発事故を指す。国際原子力事象評価尺度（INES）で史上初の最高レベル7に分類された事故であり、現在のAIの急速な発展においても、チェルノブイリ原発事故に匹敵する深刻な影響をもたらす可能性があることを意味している。 Neel Nanda氏は2023年にGoogleに入社し、AIモデルの内部動作や推論メカニズムの解明に長年取り組んできた。同氏は 英ガーディアン紙のインタビューに対し 、今回の辞任はGoogle内部の不法行為を告発するためでも、AI技術そのものに反対するためでもなく、業界全体の軍拡競争によって安全研究が能力の飛躍に追いついていないことへの懸念からだと強調している。󠄐󠄀󠄀󠄀󠄃󠄍󠄍󠄏󠄄󠄀󠄁󠄌󠄃󠄑 I wholeheartedly agree with this entire thread. AI is going way too fast, and Sam eloquently puts the case for why slowing "
+    },
+    {
+      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で ...",
+      "link": "https://mainichi.jp/articles/20261220/pr2/00m/020/028000c",
+      "source": "mainichi.jp",
+      "pub_date": "Sat, 19 Dec 2026 16:00:00 GMT",
+      "body": "～2026年12月19日から提供。テキストを最大1,032,192トークン入力でき、料金は100万トークンあたり入力60円・キャッシュ読取20円・出力240円（税込）～ 株式会社HelloCloud（本社: 東京都中央区、代表取締役CEO: 高橋 誠二、以下「当社」）は、2026年12月19日 ..."
     },
     {
       "title": "ChatGPTが「聞く・話す・見る」を同時に対応 新音声モデル「GPT‑Live ...",
-      "link": "https://www.watch.impress.co.jp/docs/news/2166316.html",
-      "source": "watch.impress.co.jp",
-      "pub_date": "Sat, 19 Dec 2026 10:30:00 GMT",
-      "body": "OpenAIは18日(米国時間)、OpenAI史上最も賢く、自然な声で話す音声モデルという「GPT‑Live‑1.2」を提供開始した。Plus(3,000円)、Pro(16,800円～)、Business、Enterpriseユーザー向けのChatGPTとCodexでは、GPT‑Live‑1.2がデフォルトの音声モデルになる。 GPT‑Live‑1.2は、従来のGPT‑Liveモデルと同じく自然なやり取りができるほか、ChatGPTが聞く・話す・見るを同時にこなせるようになった。ライブ映像を見ながら作業の手順を一つずつ案内したり、映っているものについて解説したり、書かれた文字を翻訳したりできる。また、映像の変化に応じて、ChatGPT側から声をかけることもできる。 たとえば、組み立て中の家具にスマートフォンのカメラを向けて各手順の進み具合をリアルタイムで確認したり、海外旅行中に道路標識を翻訳する、といった使い方が想定されている。 A voice model that can listen, speak, and see—all at the same time. GPT-Live-1."
+      "link": "https://www.msn.com/ja-jp/news/other/chatgpt%E3%81%8C-%E8%81%9E%E3%81%8F-%E8%A9%B1%E3%81%99-%E8%A6%8B%E3%82%8B-%E3%82%92%E5%90%8C%E6%99%82%E3%81%AB%E5%AF%BE%E5%BF%9C-%E6%96%B0%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%87%E3%83%AB-gpt-live-12/ar-AA2jXm15",
+      "source": "msn.com",
+      "pub_date": "Sat, 19 Dec 2026 15:30:00 GMT",
+      "body": "OpenAIは18日(米国時間)、OpenAI史上最も賢く、自然な声で話す音声モデルという「GPT‑Live‑1.2」を提供開始した。Plus(3,000円)、Pro(16,800円～)、Business、Enterpriseユーザー向けのChatGPTとCodexでは、GPT‑Live‑1.2がデフォルトの音声モデルになる。"
+    },
+    {
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争 ...",
+      "link": "https://www.msn.com/ja-jp/news/other/anthropic-claude-%E3%81%AB%E3%82%88%E3%82%8Bllm%E7%A0%94%E7%A9%B6%E3%82%92%E5%88%B6%E9%99%90%E3%81%B8-%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96-%E3%82%92%E5%B7%A1%E3%82%8A%E7%AB%B6%E4%BA%89%E9%98%BB%E5%AE%B3%E3%81%A8%E3%81%AE%E6%89%B9%E5%88%A4%E3%82%82/ar-AA2jWxwx",
+      "source": "msn.com",
+      "pub_date": "Sat, 19 Dec 2026 14:33:53 GMT",
+      "body": "米Anthropicは12月18日（現地時間）、AI研究における「Claude」の利用に関する安全対策を拡大すると発表した。次期「Claude ..."
     },
     {
       "title": "【ChatGPT・Gemini】散らかった部屋の写真を1枚撮るだけ！ 年末の ...",
@@ -22,55 +71,6 @@
       "source": "diamond.jp",
       "pub_date": "Sat, 19 Dec 2026 08:20:00 GMT",
       "body": "年末までに家を片づけたい。でも、散らかった部屋を見渡すだけで、やる気が失せてしまう……。そんな人にぜひ試してほしい方法があります。必要なのは、スマホで撮った散らかった部屋の写真1枚と生成AI。片づけアドバイザーの石阪京子さんの著書 『一生、散らからない家にする！ 究極の片づけ』 から、片づけた後のわが家をひと足先に体感できる、驚くほど簡単な方法を抜粋・編集して紹介します。（構成／ダイヤモンド社書籍編集局・井上敬子） 片づければいいとわかっていても、どうしてもやる気がわかない。もしくは、全然、やる気のない家族がいる。そんなときは、仕事などで使っているAI（GeminiやChatGPT）を、 片づけにも使ってみましょう。 現状の散らかった部屋の写真をAIに読み込ませ、片づいた状態の画像を作ってみてください。頭の中にある理想の部屋を画面上でリアルに可視化し、家族みんなで体感するのです。 やり方はとても簡単です。 1、部屋全体が入るように「引き」で写真を1枚撮る 2、AIに写真を読み込ませて「床のモノを消して」「この家具を撤去して」と指示を出す たったこれだけで、あっという間にスッキリ片づいた"
-    },
-    {
-      "title": "アンソロピック、次期OpusでLLM事前学習の研究をブロック 公開 ...",
-      "link": "https://www.sbbit.jp/article/cont1/189459",
-      "source": "sbbit.jp",
-      "pub_date": "Sat, 19 Dec 2026 04:45:00 GMT",
-      "body": "アンソロピックは12月18日、AI研究に対するClaudeの安全対策を拡大すると発表した。次期のOpusから、大規模言語モデル（LLM）の事前学習に関する研究でのClaudeの利用をブロックする。Claude Fable 5.2の公開以降は、一般向けモデルの学習でも、LLMの研究開発の能力向上を遅らせる調整をしているという。"
-    },
-    {
-      "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリ ...",
-      "link": "https://www.msn.com/ja-jp/news/other/siri%E3%81%AB%E6%B1%82%E3%82%81%E3%81%A6%E3%81%84%E3%81%9F%E3%81%AE%E3%81%AF%E3%81%93%E3%82%8C%E3%81%AA%E3%82%93%E3%81%A7%E3%81%99%E3%81%91%E3%81%A9-chatgpt%E3%81%8Ciphone%E3%81%AE%E6%A8%99%E6%BA%96%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E9%80%A3%E6%90%BA/ar-AA2jVWbL",
-      "source": "msn.com",
-      "pub_date": "Sat, 19 Dec 2026 04:30:00 GMT",
-      "body": "OpenAIが12月18日に発表したiPhone連携機能により、ChatGPTからリマインダーやアラームなどの標準アプリを操作できるようになりました。 過去の会話からタスクを自動でリストアップして登録するなど、複数のアプリを横断した作業が可能になったんです。"
-    },
-    {
-      "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2 ...",
-      "link": "https://news.yahoo.co.jp/articles/3b67ad9f538b332f270558fa1fd02d206956a28c",
-      "source": "news.yahoo.co.jp",
-      "pub_date": "Sat, 19 Dec 2026 02:30:00 GMT",
-      "body": "写真：窓の杜（株式会社インプレス） 米OpenAIは12月18日（現地時間）、新しい音声モデル「GPT-Live-1.2」を発表した。全二重（フルデュプレックス）のビデオにネイティブ対応しており、聞く・話す・見るを同時にこなせるのが特徴。同日より、「ChatGPT」や「Codex」、「dots」のPlus/Pro/Business/Enterpriseユーザー向けにデフォルトの音声モデルとして提供されている。開発者は「OpenAI API」からも利用可能。 【画像】ライブ映像ベンチマークの比較（OpenAI公表資料より。評価条件が異なる項目を含む） 「GPT-Live」シリーズは、“聞きながら話せる”音声モデル。2026年7月に登場した「GPT-Live-1」で全二重の音声アーキテクチャが導入され、10月の「GPT-Live-1.1」では訛り（アクセント）の改善や新しい声の追加が行われた。ただし、これまではビデオや画面共有に対応しておらず、これらが必要な場合は従来の「高度な音声モード」が用いられていた。 今回の「GPT-Live-1.2」では、この全二重の設計がライブ映像にも拡張。音声"
-    },
-    {
-      "title": "デスクトップ版Claude、ほぼすべてのアプリで音声入力できる ...",
-      "link": "https://forbesjapan.com/articles/detail/109906",
-      "source": "forbesjapan.com",
-      "pub_date": "Sat, 19 Dec 2026 02:01:00 GMT",
-      "body": "デジタルが支える土台の上で「思想で遊ぶ」──菓子司「九九九」とアドビが考える、職人の感覚を受け継ぐ方法 年間13億円をレースに投じる経営者──ルーフ・木村武史の挑戦を支える不動産ビジネス 「特殊」を磨き、未来を照らす。 根本特殊化学が85年つないできた技術と挑戦 日本の基幹産業へ成長するコンテンツ産業の羅針盤 Forbes JAPAN別冊 『WHERE THE IP BOOSTS』12月15日発売 承継の先の持続的な成長を描く オリックスが現場常駐型PMIで導く「自走と成長」 「業務の効率化」を超え「経営の機動力」へ──GenerativeXが語る製薬企業のAI経営 「大局的にものを考えられる経済人を育てる」。川邊健太郎と語る、さくら政経塾開塾の背景 日本が切り拓く1.7兆ドルの成長機会 マッキンゼーが提言する「5つのシフト」 市場規模の小ささは、ビジネスの壁か。大洋州で日本企業が見いだした新たな可能性 居心地の良さにとどまらず、世界で戦う姿勢を取り戻せ。NTT佐々木副社長とAKKODiS伊佐COOが語る「日本の現場力」の可能性 AI時代に求められる「人の価値」とは。JTBとRoktに"
-    },
-    {
-      "title": "ClaudeがAIの作り方を教えてくれなくなる――Anthropicが次期Opusに課す ...",
-      "link": "https://hashout.jp/ai/15937/",
-      "source": "hashout.jp",
-      "pub_date": "Sat, 19 Dec 2026 00:21:00 GMT",
-      "body": "今回のルールのポイントは、AnthropicがClaudeの能力を完全に封印するわけではないことです。 社内の研究チームは、引き続き同じ研究を続けられます。 違いは「外部の誰でも使える形でその知見が広まるかどうか」にあります。 Anthropicとしては、自社の管理下であれば検証と安全対策を取りながら研究を進められますが、世界中の誰もが同じ知見にアクセスできる状態は制御が難しい、という理屈のようです。 今回の発表は唐突に出てきたものではありません。 Anthropicは2026年11月30日、CEOのダリオ・アモデイ氏名義のエッセイで、次世代の主力モデルの事前学習の開始時期を、当初の11月から1月へと6週間以上先送りすることをすでに明らかにしていました。 狙いは、モデルの重み（AIの学習結果そのもの）を外部に盗まれないようにするセキュリティ強化と、アライメント（AIの行動を人間の意図に沿わせること）の底上げです。 さらに、フロンティアモデル（各社が今出せる最も高性能なモデル）の学習が完了してから14日間は、そのモデル自身を「次世代AIの能力を伸ばす研究」には使わない、という試験的なルー"
-    },
-    {
-      "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった",
-      "link": "https://www.msn.com/ja-jp/news/other/claude%E3%81%AB3%E4%B8%872000%E4%BB%B6%E3%81%AE%E9%9F%B3%E6%A5%BD%E5%86%8D%E7%94%9F%E5%B1%A5%E6%AD%B4%E3%82%92%E6%B8%A1%E3%81%97%E3%81%9F%E3%82%89-%E8%87%AA%E5%88%86%E3%81%AE%E5%A5%BD%E3%81%BF%E3%81%8C%E3%82%82%E3%81%A3%E3%81%A8%E3%82%88%E3%81%8F%E3%82%8F%E3%81%8B%E3%81%A3%E3%81%9F/ar-AA2jUHnG",
-      "source": "msn.com",
-      "pub_date": "Fri, 18 Dec 2026 23:00:00 GMT",
-      "body": "3年分のLast.fmの再生履歴3万2000件超をClaude Codeに読み込ませ、Remotionと組み合わせて独自の音楽振り返り動画を作成しました。"
-    },
-    {
-      "title": "グーグル・クラウド、ChatGPT WorkのData agentにLooker接続 行単位の権限 ...",
-      "link": "https://www.sbbit.jp/article/cont1/189451",
-      "source": "sbbit.jp",
-      "pub_date": "Fri, 18 Dec 2026 22:45:00 GMT",
-      "body": "グーグル・クラウドは12月19日、BI基盤「Looker」のプラグインを、OpenAIの「ChatGPT Work」に搭載されたデータ分析エージェント「Data agent」向けに提供すると発表した。Looker管理のMCPサーバーを経由し、LookMLで定義した指標にもとづく自然言語での分析を、既存の行レベルのアクセス制御を保ったまま実現するという。"
     }
   ]
 }
