@@ -1,76 +1,76 @@
 {
   "theme": "生成AIの最新ニュース",
-  "updated_at": "2026-12-20T23:09:08.353327+00:00",
+  "updated_at": "2026-12-21T04:30:58.394808+00:00",
   "items": [
     {
-      "title": "ChatGPT、音声でPCを操作する「Skydive」がWindowsに対応 plusにも期間限定 ...",
-      "link": "https://www.msn.com/ja-jp/technology/tech-companies/chatgpt-%E9%9F%B3%E5%A3%B0%E3%81%A7pc%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B-skydive-%E3%81%8Cwindows%E3%81%AB%E5%AF%BE%E5%BF%9C-plus%E3%81%AB%E3%82%82%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E3%81%A7%E9%96%8B%E6%94%BE/ar-AA2jZtQf",
-      "source": "msn.com",
-      "pub_date": "Sun, 20 Dec 2026 13:16:16 GMT",
-      "body": "米OpenAIは12月18日（現地時間）、音声やテキストの指示に応じてAIがPCをリアルタイムに操作する「Skydive」の提供を、Windows向けのChatGPTデスクトップアプリに拡大した。12月14日のmacOS版での先行提供から4日でWindowsにも対応した。"
-    },
-    {
-      "title": "MacBook AirでClaude Code、iPhoneでは音声モード。中平健太さんのAI環境 ...",
-      "link": "https://news.mynavi.jp/techplus/article/20261221-5578286/",
-      "source": "news.mynavi.jp",
-      "pub_date": "Sun, 20 Dec 2026 09:30:00 GMT",
-      "body": "AIによって人間は仕事を奪われるのか、それとも自分の能力を高めるために使えるのか……。そんな迷いを抱く人に読んでほしい書籍が『AIで終わる人 AIで化ける人』です。全4回のこの連載では、著者の中平健太さん自身のAIとの向き合い方を聞きます。最終回となる第4回は、MacやiPhoneでAIをどう使っているのかを聞き、仕事と日常の具体的な実践を紹介します。仕事の中心はMacBook Airで使うClaude CodeとCodex、iPhoneではChatGPTの音声モードです。  『AIで終わる人 AIで化ける人 「AIが当たり前」の時代を生き抜く20の思考変革』 （中平健太 著、ダイヤモンド社、1,980円（税込）） 日常的にAIを使う中平健太さんは、どのような仕事環境を整えているのでしょうか。主に手元で使っているのは MacBook Air です。仕事の軸足をMacに置きながら、iPhoneでも日常的にAIを使っています。 主なAIツールは、「Claude Code」と「Codex」です。いずれも自然な言葉で指示を出して作業を進めるために使っています。中心に据えるのはClaude Co"
-    },
-    {
-      "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々",
-      "link": "https://www.nikkei.com/article/DGXZQOUC1761J0X11C26A2000000/",
-      "source": "nikkei.com",
-      "pub_date": "Sun, 20 Dec 2026 07:00:00 GMT",
-      "body": "朝の血圧急上昇を防ぐ超簡単2分体操 Gooday クラファン、会社員の副業でも活用 日経HCラボ 履き心地を追求した柔らかい鹿革製靴 未来ショッピング 承継やり直し 業績低迷からV字回復 BizGate 1日2問、言語化力を磨く新習慣！ スキルアップ 2026年 世界の注目都市 世界の高級不動産 江夏豊が日本文化に残した足跡たどる BizGate セレクション 未来面「国産農畜産物の価値、あなたはどのように伝える？」 全国農業協同組合中央会・神農佳人会長（11月24日） 日経優秀製品・サービス賞2025 日立・プリファードネットワークスなどに 日経優秀製品賞が決定 NIKKEI ニュースレター 日経電子版が提供するニュースレターサービス「NIKKEI Briefing」などのご登録はこちら BSテレ東 「NIKKEI NEWS NEXT」「NIKKEI 日曜サロン」編集委員・記者らがニュースを解説 トレンドウオッチ 新着"
-    },
-    {
-      "title": "アンソロピック傘下のBun 1.5、Claude Codeを事前コンパイルしメモリと ...",
-      "link": "https://www.sbbit.jp/article/cont1/189489",
-      "source": "sbbit.jp",
-      "pub_date": "Sun, 20 Dec 2026 06:44:00 GMT",
-      "body": "アンソロピック傘下のJavaScriptランタイム「Bun」が12月18日、最新版「Bun 1.5」を公開した。TypeScriptなどを実行前に機械語へ変換する「bun compile」を搭載し、型チェック、リント、フォーマットも内蔵した。Claude Codeに適用し、メモリとCPUの使用を40％減らしたと説明している。"
-    },
-    {
-      "title": "OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の ...",
-      "link": "https://www.sbbit.jp/article/cont1/189480",
-      "source": "sbbit.jp",
-      "pub_date": "Sun, 20 Dec 2026 04:45:00 GMT",
-      "body": "OpenAIは12月18日、ChatGPTの回答形式を刷新する「Intelligent UI」の仕組みを公開した。Markdownでは表せない図解や操作できる画面を、モデルが質問ごとに組み立てて返す。サーバ側のコンパイラやクライアントの実行基盤などで構成し、HTMLの表現力と通常のチャットの応答速度の両立を狙ったという。"
-    },
-    {
-      "title": "LLMと意志決定モデルの使い分けの基準",
-      "link": "https://www.msn.com/ja-jp/news/other/llm%E3%81%A8%E6%84%8F%E5%BF%97%E6%B1%BA%E5%AE%9A%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91%E3%81%AE%E5%9F%BA%E6%BA%96/ar-AA2jXLti",
-      "source": "msn.com",
-      "pub_date": "Sun, 20 Dec 2026 02:00:00 GMT",
-      "body": "TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。"
-    },
-    {
-      "title": "ChatGPTが「聞く・話す・見る」を同時に対応 新音声モデル「GPT‑Live ...",
-      "link": "https://www.watch.impress.co.jp/docs/news/2166316.html",
-      "source": "watch.impress.co.jp",
-      "pub_date": "Sun, 20 Dec 2026 00:29:00 GMT",
-      "body": "OpenAIは18日(米国時間)、OpenAI史上最も賢く、自然な声で話す音声モデルという「GPT‑Live‑1.2」を提供開始した。Plus(3,000円)、Pro(16,800円～)、Business、Enterpriseユーザー向けのChatGPTとCodexでは、GPT‑Live‑1.2がデフォルトの音声モデルになる。 GPT‑Live‑1.2は、従来のGPT‑Liveモデルと同じく自然なやり取りができるほか、ChatGPTが聞く・話す・見るを同時にこなせるようになった。ライブ映像を見ながら作業の手順を一つずつ案内したり、映っているものについて解説したり、書かれた文字を翻訳したりできる。また、映像の変化に応じて、ChatGPT側から声をかけることもできる。 たとえば、組み立て中の家具にスマートフォンのカメラを向けて各手順の進み具合をリアルタイムで確認したり、海外旅行中に道路標識を翻訳する、といった使い方が想定されている。 A voice model that can listen, speak, and see—all at the same time. GPT-Live-1."
-    },
-    {
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争 ...",
-      "link": "https://news.yahoo.co.jp/articles/c7b7689c521d30eaa9e157902244de83ac253680",
+      "title": "“城田優”AIコンペ開催！グランプリ特典は「本人との企画 ...",
+      "link": "https://news.yahoo.co.jp/articles/8a85ffb5c1a0cb7d030f1effda2353569db892c7",
       "source": "news.yahoo.co.jp",
-      "pub_date": "Sat, 19 Dec 2026 23:33:00 GMT",
-      "body": "（写真：ITmedia NEWS） 米Anthropicは12月18日（現地時間）、AI研究における「Claude」の利用に関する安全対策を拡大すると発表した。次期「Claude Opus」からLLM（大規模言語モデル）の事前学習に関する研究を制限する他、今後公開するモデルのAI研究開発能力の向上を意図的に抑える。一方、自社内で使う研究用モデルには同様の制限を設けない。この方針に対し、AI業界や米政府関係者から、技術や権力の集中を招くとの批判が上がっている。 【その他の画像】 共同創業者で責任あるスケーリング担当責任者のサム・マッキャンドリッシュ氏が公式ブログで説明した。次期Opusでは、LLMの規模を問わず、事前学習用データ、トークナイザー、モデルのアーキテクチャ、最適化アルゴリズム、スケーリングに関する作業をブロックする。強化学習などについては当面、大部分の作業をブロックしないが、将来的には制限対象を拡大する可能性がある。 制限が発動した場合はユーザーに通知し、Claudeアプリでは旧モデルに自動的に切り替える。APIでも開発者がこの仕組みを有効にできる。一般的なコーディングや、金"
+      "pub_date": "Sun, 20 Dec 2026 20:29:00 GMT",
+      "body": "株式会社海馬 今回のコンペは、“城田優”が14年ぶりに発表したオリジナルアルバム『¡Que será será!』の発売を記念して行われるもの。注目の特典はグランプリ特典で、受賞者1名は2027年に“城田優”本人とのオンライン企画ミーティングに招待される。ファンミーティングで使う映像や、アルバム収録曲の新たなMVなど、今後の映像制作に向けて本人と直接アイデアを交わせる場になる。ミーティングで生まれた企画を外部に発注する場合は、主催者が受賞者に優先して制作の相談を行う予定で、秘密保持契約を結んだうえで内容や納期、報酬などを協議する。双方が条件に合意し、別途契約を結んだ場合に限り、正式発注と報酬の支払いが行われる。 募集するのは、生成AIを活用した縦型（9:16）、60秒以内のミュージックビデオ。対象楽曲は表題曲「¡Que será será!」と「紅海月」「陽だまりの色」の3曲で、1作品につき1曲を選び、好きな一節を映像化する。歌詞から浮かぶ物語をアニメで描く、メロディーの変化を色や光で表現するなど、表現方法は自由だ。応募期間は2026年12月18日（金）〜2027年1月11日（月）23"
     },
     {
-      "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは",
-      "link": "https://www.msn.com/ja-jp/entertainment/%E5%85%A8%E8%88%AC/%E8%A8%80%E8%91%89%E3%81%A7%E6%8C%87%E7%A4%BA%E3%81%97%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E4%BD%BF%E3%81%88%E3%82%8B%E7%94%9F%E6%88%90ai-%E9%9F%B3%E6%A5%BD%E7%94%9F%E6%88%90ai-suno-%E3%81%AE%E6%96%B0%E6%A9%9F%E8%83%BD%E3%81%A8%E3%81%AF/ar-AA2jXzki",
+      "title": "実は身近にあるエヌビディアのチップ…Nintendo SwitchからChatGPTまで ...",
+      "link": "https://news.yahoo.co.jp/articles/230a57b89ca4c3c5a59222529ccf61e56141adf7",
+      "source": "news.yahoo.co.jp",
+      "pub_date": "Sun, 20 Dec 2026 20:29:00 GMT",
+      "body": "2026年10月、エヌビディアがベルリンで開催したGPUテクノロジー・カンファレンスで、同社の新型「Vera」コンピューターを披露するジェンスン・フアンCEO。（Sean Gallup/Getty Images） エヌビディアのGPU（画像処理半導体）は、1秒間に数兆回もの計算を実行できる。それらはAIチャットボットやデータセンターだけでなく、ゲーム機や自動運転車を動かす力となっている。今回紹介する10の製品にはすべて、エヌビディアのチップが搭載されている（あなたの家にもあるかもしれない）。 エヌビディア（Nvidia）はAI業界での急成長に加え、共同創業者のジェンスン・フアン（Jensen Huang）氏が上院公聴会に出席し、不倫を認めたことも重なり、いまやテック業界で最も知名度の高い企業の1つとなった。 【全画像をみる】実は身近にあるエヌビディアのチップ…Nintendo SwitchからChatGPTまで、10の事例を紹介 同社のチップは、文字通り家庭の中にも入り込んでいる。 エヌビディアは1993年、フアン氏とクリス・マラコウスキー（Chris Malachowsky）氏、カー"
+    },
+    {
+      "title": "ちょ待って。GoogleがライバルAIの「記憶」に30日の期限。ChatGPTや ...",
+      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/%E3%81%A1%E3%82%87%E5%BE%85%E3%81%A3%E3%81%A6-google%E3%81%8C%E3%83%A9%E3%82%A4%E3%83%90%E3%83%ABai%E3%81%AE-%E8%A8%98%E6%86%B6-%E3%81%AB30%E6%97%A5%E3%81%AE%E6%9C%9F%E9%99%90-chatgpt%E3%82%84claude%E3%81%AB%E5%BD%B1%E9%9F%BF%E3%81%AF/ar-AA2k1j1I",
       "source": "msn.com",
-      "pub_date": "Sat, 19 Dec 2026 19:00:00 GMT",
-      "body": "音楽生成AI「Suno」に、プロンプト不要の新機能「Spin」が登場。曲を聴きながら楽器やテンポ、ボーカルなどを選ぶと、次の曲に反映される。音楽の知識がなくても、自分好みの曲づくりを楽しめそうだ。"
+      "pub_date": "Sun, 20 Dec 2026 19:45:00 GMT",
+      "body": "AIがGmailから覚えたあなたのこと、来年2月からは「30日で期限切れ」です。 ChatGPTやClaude（クロード）にGmailやGoogleカレンダーをつないで、「来週の予定まとめて」「あの返信、下書きしといて」とお願いしている人、けっこういますよね。 使うほど話が早くなるのが、ああいうAIのうれしいところ。最近はAIエージェントも使えるようになり、「いつもの感じで」が通じた日はちょっと感 ..."
     },
     {
-      "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で ...",
-      "link": "https://mainichi.jp/articles/20261220/pr2/00m/020/028000c",
-      "source": "mainichi.jp",
-      "pub_date": "Sat, 19 Dec 2026 18:22:00 GMT",
-      "body": "～2026年12月19日から提供。テキストを最大1,032,192トークン入力でき、料金は100万トークンあたり入力60円・キャッシュ読取20円・出力240円（税込）～ 株式会社HelloCloud（本社: 東京都中央区、代表取締役CEO: 高橋 誠二、以下「当社」）は、2026年12月19日 ..."
+      "title": "ChatGPTの「Skydive」がWindows対応、Plusも1月2日まで無料",
+      "link": "https://www.msn.com/ja-jp/news/other/chatgpt%E3%81%AE-skydive-%E3%81%8Cwindows%E5%AF%BE%E5%BF%9C-plus%E3%82%821%E6%9C%882%E6%97%A5%E3%81%BE%E3%81%A7%E7%84%A1%E6%96%99/ar-AA2k1dIo",
+      "source": "msn.com",
+      "pub_date": "Sun, 20 Dec 2026 19:42:48 GMT",
+      "body": "OpenAIは12月18日(米国時間)、ChatGPTのデスクトップアプリからPCをリアルタイムに操作できる「Skydive」のWindows版の提供を開始した。対象はChatGPT ProとChatGPT BusinessのPremiumシート。ChatGPTアプリのサイドバー下部にある「Skydive」から利用を開始できる。"
+    },
+    {
+      "title": "「大変申し訳ございません」ベテラン漫画家・田辺剛、生成AIで ...",
+      "link": "https://www.msn.com/ja-jp/news/other/%E5%A4%A7%E5%A4%89%E7%94%B3%E3%81%97%E8%A8%B3%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93-%E3%83%99%E3%83%86%E3%83%A9%E3%83%B3%E6%BC%AB%E7%94%BB%E5%AE%B6-%E7%94%B0%E8%BE%BA%E5%89%9B-%E7%94%9F%E6%88%90ai%E3%81%A7%E6%8F%8F%E3%81%84%E3%81%9F%E3%81%93%E3%81%A8%E3%82%92%E8%87%AA%E3%82%89%E5%91%8A%E7%99%BD%E3%81%97-%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E8%AC%9D%E7%BD%AA/ar-AA2k0BVf",
+      "source": "msn.com",
+      "pub_date": "Sun, 20 Dec 2026 19:19:24 GMT",
+      "body": "『ラヴクラフト傑作集』で知られる漫画家・田辺剛が、生成AIを使って漫画を描いたことを認め、自ら謝罪文を投稿。AIを使った創作をめぐり賛否が分かれている。"
+    },
+    {
+      "title": "知能爆発と中国の追い上げを警戒、次期Claude OpusがLLM事前学習を拒否",
+      "link": "https://www.msn.com/ja-jp/news/news/%E7%9F%A5%E8%83%BD%E7%88%86%E7%99%BA%E3%81%A8%E4%B8%AD%E5%9B%BD%E3%81%AE%E8%BF%BD%E3%81%84%E4%B8%8A%E3%81%92%E3%82%92%E8%AD%A6%E6%88%92-%E6%AC%A1%E6%9C%9Fclaude-opus%E3%81%8Cllm%E4%BA%8B%E5%89%8D%E5%AD%A6%E7%BF%92%E3%82%92%E6%8B%92%E5%90%A6/ar-AA2k0BXb",
+      "source": "msn.com",
+      "pub_date": "Sun, 20 Dec 2026 19:07:14 GMT",
+      "body": "次期Opusモデルからは、Claudeの最新モデルにLLM(大規模言語モデル)の事前学習研究を手伝わせることができなくなる。米Anthropicは12月18日(現地時間)、次期Opusモデルから、LLMの事前学習に関する研究への支援をブロックすると発表した。"
+    },
+    {
+      "title": "「Claude Code」、メモリとCPUの使用量がともに40％減 起動も20％高速化",
+      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/claude-code-%E3%83%A1%E3%83%A2%E3%83%AA%E3%81%A8cpu%E3%81%AE%E4%BD%BF%E7%94%A8%E9%87%8F%E3%81%8C%E3%81%A8%E3%82%82%E3%81%AB40-%E6%B8%9B-%E8%B5%B7%E5%8B%95%E3%82%8220-%E9%AB%98%E9%80%9F%E5%8C%96/ar-AA2jZRxB",
+      "source": "msn.com",
+      "pub_date": "Sun, 20 Dec 2026 16:13:00 GMT",
+      "body": "米Anthropicは12月18日（現地時間）、プログラミング支援AI「Claude Code」のメモリー使用量とCPU使用率をそれぞれ40％削減したと発表した。起動も20％速くなったという。 同社は12月7日に公開した「Claude Code ..."
+    },
+    {
+      "title": "Anthropic、“AIがコードを書く時代”に向けたRust風新言語「Rattle ...",
+      "link": "https://www.msn.com/ja-jp/news/other/anthropic-ai%E3%81%8C%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%8F%E6%99%82%E4%BB%A3-%E3%81%AB%E5%90%91%E3%81%91%E3%81%9Frust%E9%A2%A8%E6%96%B0%E8%A8%80%E8%AA%9E-rattle-%E5%85%AC%E9%96%8B-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AE%E6%AD%A3%E3%81%97%E3%81%95%E3%82%92%E5%AE%9F%E8%A1%8C%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%83%90%E3%82%A4%E3%83%88%E5%88%97%E3%81%BE%E3%81%A7%E6%95%B0%E5%AD%A6%E7%9A%84%E3%81%AB%E8%A8%BC%E6%98%8E-%E7%94%9F%E6%88%90ai%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA%E3%82%A2%E3%83%83%E3%83%97/ar-AA2k0Ao1",
+      "source": "msn.com",
+      "pub_date": "Sun, 20 Dec 2026 16:11:28 GMT",
+      "body": "1週間の気になる生成AI技術・研究をいくつかピックアップして解説する連載「生成AIウィークリー」から、特に興味深いAI技術や研究にスポットライトを当てる生成AIクローズアップ。 今回は、Anthropicがリサーチプレビューとして公開した、Rustに似た依存型付きプログラミング言語「Rattle」を取り上げます。コードは原則としてApache ..."
+    },
+    {
+      "title": "アンソロピック、次期高性能AIモデルのLLM研究支援制限",
+      "link": "https://www.msn.com/ja-jp/news/other/%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%AD%E3%83%94%E3%83%83%E3%82%AF-%E6%AC%A1%E6%9C%9F%E9%AB%98%E6%80%A7%E8%83%BD%EF%BD%81%EF%BD%89%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%EF%BD%8C%EF%BD%8C%EF%BD%8D%E7%A0%94%E7%A9%B6%E6%94%AF%E6%8F%B4%E5%88%B6%E9%99%90/ar-AA2k0xtT",
+      "source": "msn.com",
+      "pub_date": "Sun, 20 Dec 2026 16:00:04 GMT",
+      "body": "[１８日 ロイター] - 米人工知能（ＡＩ）開発企業アンソロピックは１８日、ＡＩモデル「クロード」を使った研究に対する安全対策を拡充し、高性能モデル「オーパス」の次期版が、大規模言語モデル（ＬＬＭ）の事前学習に関する研究支援を行わないようにすると発表した。ＡＩ技術が急速に進歩し、人間による制御が困難になる事態を防ぐ狙いがある。 新たな方針では、ＬＬＭ開発の初期段階に当たる事前学習に関する質問への回 ..."
+    },
+    {
+      "title": "【生成AI事件簿】若者の仕事が2つ減ると別の仕事が1つ減るとの試算 ...",
+      "link": "https://jbpress.ismedia.jp/articles/-/98639?page=2",
+      "source": "jbpress.ismedia.jp",
+      "pub_date": "Sun, 20 Dec 2026 16:00:00 GMT",
+      "body": "この若手雇用の減少を、経済全体への波及として計算し直したのが、Fortune誌が紹介したImplanの試算だ。 CBS Newsの報道によれば 、同社は報告書で、給料がなくなれば「それに伴う消費も起きない」と指摘する。AIの影響を受けやすい分野で若手の仕事が2つ失われるごとに、他の分野でもおよそ1つの仕事が失われるという。 Fortuneによれば、若手が受け取るはずだった賃金は年約95億ドル。その消費が消えることで、小売、医療、飲食などで約7万9500人分の仕事が失われ、米国の国内総生産（GDP）は年111億ドル押し下げられると同社は推計する。 CBS Newsによると、この賃金が支えるはずだったのは、年収5万〜7万ドルほどの世帯だ。収入の大半を消費に回す層だけに、影響は素早く地元の商売に及ぶ。 Implanのエコノミスト、ナデージュ・ンゴムシ氏はFortuneの記事で、「仕事の喪失はオフィス系の産業で始まっているが、経済的な影響を最も強く受けているのはメインストリート（地域の商店街）のビジネスだ」と述べている。 ただ、年111億ドルという金額は、 名目GDPが約33兆ドルに達する米国"
     }
   ]
 }
