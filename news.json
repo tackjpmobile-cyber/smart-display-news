@@ -1,76 +1,76 @@
 {
   "theme": "生成AIの最新ニュース",
-  "updated_at": "2026-12-22T03:04:57.355877+00:00",
+  "updated_at": "2026-12-22T11:05:38.573285+00:00",
   "items": [
-    {
-      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き ...",
-      "link": "https://news.yahoo.co.jp/articles/d56fde5ab3c806c4982bf249658b053c1d4f3f70",
-      "source": "news.yahoo.co.jp",
-      "pub_date": "Mon, 21 Dec 2026 19:04:00 GMT",
-      "body": "（画像：Anthropic） 米Anthropicは12月21日（現地時間）、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を公開した。Opusは大規模なコードベースの監査など複雑で長時間の作業、Sonnetはバグ修正や報告書の下書きなどの日常業務に向くとしている。 Claude Opus 5.6、Sonnet 5.6と他社モデルのベンチマーク比較（画像：Anthropic） Anthropicによると、Opus 5.6は情報源をより深く読み込み、自分の作業をより入念に確認するようになった。図表の読み取りや3Dモデルの作成などに関わる視覚・空間認識も改善した。Sonnet 5.6については、外部テスターによる540ページの文書監査で、仕込んだ誤りの94％を発見し、「Sonnet 5.5」の65％を上回ったという。 総合指標「AA Intelligence Index v5.1」のスコアは、Opusが「Opus 5.5」の55から65に、Sonnetが52から59に上がった。コーディングの「FrontierCode 2.0」では、Opus 5.6が5"
-    },
-    {
-      "title": "Claude Opus 5.6/Sonnet 5.6公開 視覚・空間認識能力を大幅向上、Duetで ...",
-      "link": "https://news.yahoo.co.jp/articles/ef5ef78fef25b76c5e0ff1d46a57148977fa04eb",
-      "source": "news.yahoo.co.jp",
-      "pub_date": "Mon, 21 Dec 2026 19:04:00 GMT",
-      "body": "写真：Impress Watch（株式会社インプレス） Anthropicは21日(米国時間)、最新モデルとなる「Claude Opus 5.6」と「Sonnet 5.6」を提供開始した。コーディング、分析、設計などの能力を向上したほか、リスクの高い領域において強力な安全対策を講じたという。全ての有料プランで利用できるほか、Sonnet 5.6は無料プランでも利用可能。また、Amazon Web Services、Google Cloud、Microsoft Foundryからもアクセスできる。 【この記事に関する別の画像を見る】 Claudeでは上からFable、Opus、Sonnet、Haikuの4つのモデルを提供しているが、このうち中核となるOpusとSonnetを5.6にバージョンアップした。 Claude Opus 5.6は、Opus 5.5から大幅な改良が加えられており、価格は従来と同じで入力100万トークンあたり4ドル、出力100万トークンあたり20ドル。Opus 5.5よりも慎重に動作し、ソースを深く読み込み、自身の作業をより入念にチェックするという。 特に視覚認識と空"
-    },
     {
       "title": "エムケー、国内メーカー初のドライブスルー洗車機…生成AIが ...",
       "link": "https://news.yahoo.co.jp/articles/16118d4c4f047f5d7646c33fd340b5bd7f03c296",
       "source": "news.yahoo.co.jp",
-      "pub_date": "Mon, 21 Dec 2026 18:57:00 GMT",
+      "pub_date": "Tue, 22 Dec 2026 03:05:00 GMT",
       "body": "エムケー精工は生成ＡＩ（人工知能）を活用して天候や季節、地域の特性に応じた洗車コースを提案するドライブスルー洗車機「クレント」を発売した。洗車機のコース選択にＡＩ技術を国内メーカーで初めて採用した。販売目標や価格は非公表。 【写真】生成ＡＩと連携したエムケー精工の洗車機 気象情報や店舗の立地条件から、利用者に適した洗車コースやトッピングメニューを提案する。花粉や黄砂が付着しやすい日は高圧ジェットと泡洗浄を、海沿いで潮風や紫外線の影響を受けやすい日は撥水（はっすい）コーティングを勧める。店舗オーナーが設定した１０種類の洗車コースと３種類のトッピングメニューから選んで提案する。すでに通信機を搭載したＩｏＴ（モノのインターネット）サービスを展開済みで、これを用いて外部の生成ＡＩサービスと洗車機が連携する。"
     },
     {
-      "title": "年末年始は「Claude」の利用枠が2倍に「Opus 5.6を楽しんで」有料 ...",
-      "link": "https://www.msn.com/ja-jp/money/%E5%85%A8%E8%88%AC/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AF-claude-%E3%81%AE%E5%88%A9%E7%94%A8%E6%9E%A0%E3%81%8C2%E5%80%8D%E3%81%AB-opus-5-6%E3%82%92%E6%A5%BD%E3%81%97%E3%82%93%E3%81%A7-%E6%9C%89%E6%96%99%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%90%91%E3%81%91/ar-AA2k4Low",
+      "title": "Claude Opus 5.6/Sonnet 5.6公開 視覚・空間認識能力を大幅向上、Duetで ...",
+      "link": "https://www.watch.impress.co.jp/docs/news/2166731.html",
+      "source": "watch.impress.co.jp",
+      "pub_date": "Tue, 22 Dec 2026 01:37:00 GMT",
+      "body": "なお、リスクが最も高い分野での悪用を防ぐため、強力な安全対策を講じた。このためにOpus 5.6の一般リリースを延期していた。安全対策は、生物学、サイバーセキュリティ、AI研究のごく一部(LLMの事前学習。日常的なコーディングや機械学習は対象外)、および暗号学を対象としており、ほとんどの場合、安全対策により特定のリクエストは以前のモデルにリダイレクトされる。これはOpusのみの機能となる。 また、Opus 5.6とSonnet 5.6は、LLMの事前学習研究、AIアーキテクチャ、カーネル開発に関する知識を制限する形で学習させた。これらの分野で、Opus 5.5からの大きな進歩とならないようにするためという。 一方、ベンチマークにおいては大幅な向上を見せている。エージェンティックコーディングの「FrontierCode 2.0 Main」において、Opus 5.6が57.6%(Xhigh)、Sonnet 5.6が52.1%(Xhigh)となり、GPT-6.3 Astraの44.1%、Gemini 4 Neonの46.2%(High Effort)、Gemini Heliumの37.0%を"
+    },
+    {
+      "title": "「Claude Code」「Codex」の偽スキルが人気1位に Windowsからパスワード盗む",
+      "link": "https://www.msn.com/ja-jp/technology/software/claude-code-codex-%E3%81%AE%E5%81%BD%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%8C%E4%BA%BA%E6%B0%971%E4%BD%8D%E3%81%AB-windows%E3%81%8B%E3%82%89%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E7%9B%97%E3%82%80/ar-AA2k76bE",
       "source": "msn.com",
-      "pub_date": "Mon, 21 Dec 2026 18:30:13 GMT",
-      "body": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。2027年1月4日午前9時（日本時間、以下同）まで、5時間および1週間ごとの利用上限に対し、使用量を半分でカウントする。"
+      "pub_date": "Tue, 22 Dec 2026 01:15:00 GMT",
+      "body": "AIエージェント向けスキルの大手配布サイト「skills.sh」で、Windowsパソコンからパスワードなどを盗む目的で作られた偽スキルが、直近24時間の人気ランキングで首位に立っていたことが分かった。セキュリティ企業のJFrogが12月21日（現地時間）、調査結果を公表した。"
     },
     {
-      "title": "韓国・崇実大学、生成AIでマルウェアを解析する技術開発…約7650万 ...",
-      "link": "https://www.msn.com/ja-jp/news/other/%E9%9F%93%E5%9B%BD-%E5%B4%87%E5%AE%9F%E5%A4%A7%E5%AD%A6-%E7%94%9F%E6%88%90ai%E3%81%A7%E3%83%9E%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%92%E8%A7%A3%E6%9E%90%E3%81%99%E3%82%8B%E6%8A%80%E8%A1%93%E9%96%8B%E7%99%BA-%E7%B4%847650%E4%B8%87%E5%86%86%E3%81%AE%E6%8A%80%E8%A1%93%E7%A7%BB%E8%BB%A2%E5%A5%91%E7%B4%84/ar-AA2k5nCW",
+      "title": "ChatGPT「Skydive」から始まる、声でコンピュータを操作する時代",
+      "link": "https://www.watch.impress.co.jp/docs/series/nishida/2166705.html",
+      "source": "watch.impress.co.jp",
+      "pub_date": "Tue, 22 Dec 2026 00:21:00 GMT",
+      "body": "Muse Charmが必須だとは思わないが、ちょっとした時に質問したり用件を頼んだりしたい場合、「会話すればいい」のは楽だ。 同時多発的に「AIと音声で対話する」技術の話が出てくるのは、単に技術が進化したからではなかろう。パーソナルAIエージェントをはじめとしたサービスが増え、より身近なかたちで使われ始めたこととも関係がありそうだ。 音声で入力というと「精度」、と考えがちだ。昔に比べれば認識精度は上がったものの、100%ではない。 だが、それが問題か、というと「意外とそうではない」のにも気づく。 AIは文脈を理解しようとする。間に「あー」「えっと」といったフィラーが入っても、認識が不正確でちょっと間違った言葉になっても、意外なほど「こちらが意図している回答」に進んでいく。 考えてみれば、人間だって聞き間違いは日常茶飯事。それでも、脳内である程度内容を補足・補完して会話を成り立たせている。AI自体、タイプミスを許容したり、ローマ字や仮名だけで入力しても内容を理解していたりと、人間が思う以上に「ブレのある入力」でも問題は少ない。 Museのボイスモードも、かなりちゃんと会話のキャッチボール"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識 ...",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2166715.html",
+      "source": "forest.watch.impress.co.jp",
+      "pub_date": "Mon, 21 Dec 2026 23:55:00 GMT",
+      "body": "Special Site 窓の杜 をフォローする 最新記事  AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される ～機密データ窃取の恐れ 人気スキルと同じ名称、不自然なインストール数でランキング上位を独占   「Microsoft Store Awards 2026」の受賞アプリとゲームが発表 個人開発者から大手企業まで多様な作品が選出   OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正 「Daybreak Red」の一部顧客に限定提供   無料のAI翻訳サービス「Proton Translate」が登場。ログなし、AI学習なしのプライバシー重視 日本語を含む75言語対応で画像の翻訳も利用可能。開発者向けのAPIも   「Movable Type」に“緊急”を含む4件の脆弱性、一部はすでに攻撃を観測 認証なしで「Perl」コードが実行されるおそれも。サポート終了版にも影響   「LibreOffice」に2件の脆弱性、文書の署名者を偽装されるおそれ 深刻度は最大で「High」、修正済みの「LibreOff"
+    },
+    {
+      "title": "Anthropic、Claude新モデル「Opus 5.6」「Sonnet 5.6」発表。コーディングや ...",
+      "link": "https://aismiley.co.jp/ai_news/anthropic-claude-opus-sonnet-5-6/",
+      "source": "aismiley.co.jp",
+      "pub_date": "Mon, 21 Dec 2026 23:42:00 GMT",
+      "body": "Anthropicは、新モデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表しました。コーディングや分析、デザイン性能が向上したほか、高リスク領域には強力な安全対策を導入しています。"
+    },
+    {
+      "title": "ChatGPTがパソコンの画面を見ながらリアルタイムに操作する",
+      "link": "https://news.mynavi.jp/techplus/article/ai_trend-41/",
+      "source": "news.mynavi.jp",
+      "pub_date": "Mon, 21 Dec 2026 23:00:00 GMT",
+      "body": "利用するにはmacOS 26以降と最新版のChatGPTデスクトップアプリが必要です。サイドバーの左下にあるプロフィールの横にSkydiveのアイコンが表示されるので、クリックしましょう。 初回はMacの画面収録と、クリックや文字入力などを代行するための権限を設定する必要があります。セットアップ画面は英語ですが、右側に表示される案内に従ってmacOSのシステム設定を操作します。 Skydiveの初回起動時には、Macの操作と画面収録を許可するように求められます 続いて、macOSのシステム設定にSkydiveを登録し、「システムとアプリの保護の上書き」を許可します。この権限を付与すると、SkydiveはMacやアプリ、システム設定を制御できるほか、ログイン済みのWebサイトでユーザー本人として操作したり、入力内容を読み取ったりできるようになります。 パスワードが知られる可能性もあると警告されるなど、非常に強力な権限を与えることになります。正規のアプリであることを確認し、警告の内容を十分に理解したうえで利用しましょう。業務用のパソコンで利用する場合は、社内のセキュリティルールも確認してお"
+    },
+    {
+      "title": "Claude「Opus 5.6」「Sonnet 5.6」発表 コーディング・分析能力が向上、3D ...",
+      "link": "https://news.mynavi.jp/techplus/article/20261222-5583215/",
+      "source": "news.mynavi.jp",
+      "pub_date": "Mon, 21 Dec 2026 22:56:00 GMT",
+      "body": "米Anthropicは12月21日（現地時間）、AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表した。9月に前世代のOpus 5.5とSonnet 5.5を公開してから約3カ月での更新となる。同社によると、両モデルともコーディングや分析、デザインの能力が向上した。 Claudeの全ての有料プランで両モデルを利用できる。無料プランではSonnet 5.6が新たに標準モデルとなった。日常業務を先回りして支援するAIエージェント「Claude Duet」にも、両モデルを順次導入している。開発者向けのAPI料金は、いずれも前世代から据え置いた。 上位モデルのOpus 5.6は、参照する資料をより丁寧に読み込み、作業結果の自己検証を徹底するようになったという。特に画像を認識する能力と空間を把握する能力が向上し、情報量の多い図表の読み取りやシミュレーションの作成、Webサイトのフロントエンド開発などで改善が見られたとしている。 AIエージェントのコーディング能力を測る「FrontierCode 2.0 Main」で、Opus 5.6のスコアは57.6％と、"
+    },
+    {
+      "title": "「Claude」有料版、年末年始は利用枠が2倍に Anthropicがキャンペーン",
+      "link": "https://www.msn.com/ja-jp/news/other/claude-%E6%9C%89%E6%96%99%E7%89%88-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AF%E5%88%A9%E7%94%A8%E6%9E%A0%E3%81%8C2%E5%80%8D%E3%81%AB-anthropic%E3%81%8C%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3/ar-AA2k61nv",
       "source": "msn.com",
-      "pub_date": "Mon, 21 Dec 2026 18:20:01 GMT",
-      "body": "韓国の崇実大学は14日、AIソフトウエア学部のイ・ジョンヒョン教授の研究チームが生成AI（人工知能）を活用したマルウェア（悪意のあるプログラム）の解析技術を開発し、総額6億2700万ウォン（約7650万円）に上る5件の技術移転契約を締結したと明らかにした。研究チームは2024年4月に研究に着手して以来、米国、欧州、日本などでの国際特許7件と韓国国内の特許25件の計32件を出願した。ソフトウエアの著 ..."
+      "pub_date": "Mon, 21 Dec 2026 22:36:00 GMT",
+      "body": "米Anthropicは12月22日午前4時（日本時間、以下同）、生成AI「Claude」の有料プランで利用枠を実質2倍にするキャンペーンを始めた。プログラミング支援ツール「Claude Code」も対象で、期間は2027年1月4日午前9時まで。 期間中は、5時間ごと、週ごとに設けている利用枠の消費量を通常の半分として計算する。利用者側での設定は不要だ。"
     },
     {
-      "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能 ...",
-      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/claude-opus-5-6-%E3%81%A8-claude-sonnet-5-6-%E3%81%8C%E7%99%BB%E5%A0%B4-fable%E3%82%82gemini%E3%82%82%E8%B6%85%E3%81%88%E3%82%8B%E6%80%A7%E8%83%BD%E3%81%A73d%E5%88%B6%E4%BD%9C%E6%A9%9F%E8%83%BD-claude-3d-builds-%E3%82%82%E7%99%BB%E5%A0%B4/ar-AA2k5K6e",
-      "source": "msn.com",
-      "pub_date": "Mon, 21 Dec 2026 17:56:00 GMT",
-      "body": "Anthropicが新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を2026年12月21日に発表しました。コーディングや分析、デザインなどの能力が向上したほか、自然言語による指示で3Dモデルを設計できる新機能「Claude 3D Builds」もベータ版として公開されています。"
-    },
-    {
-      "title": "ボスコ・テクノロジーズ、作業動画や操作記録から業務手順書を ...",
-      "link": "https://mainichi.jp/articles/20261222/pr2/00m/020/233000c",
-      "source": "mainichi.jp",
-      "pub_date": "Mon, 21 Dec 2026 16:00:00 GMT",
-      "body": "～ AI活用の前提となる「人の作業の形式知化」を自動化し、企業の真のDXを推進。ローカルLLM環境でも動作可能 ～ 株式会社ボスコ・テクノロジーズ（本社：東京都港区、代表取締役：林 經正、以下「ボスコ・テクノロジーズ」）は、PC画面の録画データやシステム操作記録をAIが解析し、画像付きの業務手 ..."
-    },
-    {
-      "title": "「Claude Opus 5.6」発表、プログラミング試験で「GPT-6.3 Astra」超え",
-      "link": "https://japan.cnet.com/article/35256747/",
-      "source": "japan.cnet.com",
-      "pub_date": "Mon, 21 Dec 2026 16:00:00 GMT",
-      "body": "日本を含む 提供地域 では、Claudeの全ての有料プランで両モデルを利用できる。Sonnet 5.6は、文書のチェックやアプリの画面の不具合修正など、日常的な作業を得意とする。 AIが自律的にプログラミングの課題に取り組む試験「FrontierCode 2.0 Main」で、Opus 5.6のスコアは従来の「Opus 5.5」の47.3％から57.6％に上がった。Sonnet 5.6も「Sonnet 5.5」の42.2％から52.1％に伸びた。新モデルはいずれも推論の設定を「Xhigh」にした場合の成績で、GPT-6.3 Astraの44.1％、Gemini 4 Neonの46.2％を上回った。 一方、業務の自動化を評価する「AutomationBench 1.5」では、Opus 5.6のスコアは従来の27％から63％に伸びたものの、Gemini 4 Neonの71％には届かなかった。GPT-6.3 Astraは45％だった。 プログラミングの実力を比べるため、AnthropicはOpusの新旧モデルに、ウェブブラウザーのタブ内で「Linux」のデスクトップ環境を動かせる仮想マシンを"
-    },
-    {
-      "title": "価格そのまま、制限は0.1%未満――Claude Opus 5.6とSonnet 5.6が正式 ...",
-      "link": "https://hashout.jp/ai/16730/",
-      "source": "hashout.jp",
-      "pub_date": "Mon, 21 Dec 2026 16:00:00 GMT",
-      "body": "5回挑戦して5回とも失敗したパズルを、新しいモデルは5回とも解きました。 所要時間は1回あたり13〜17分。 Anthropicが2026年12月21日に公開した「Claude Opus 5.6」と「Claude Sonnet 5.6」は、そんな分かりやすい形で前世代との差を見せつけています。 この記事では、価格・性能・そして公開前から話題になっていた「安全のための制限」が実際にはどこまでの範囲なのかを、公式発表と一次情報に基づいて整理します。 Claudeを仕事や勉強に使っている人にとっては、無料プランの中身が変わる話でもあります。 先に結論をまとめると： – Opus 5.6・Sonnet 5.6ともにAPI価格は据え置き（Opus 5.6は入力100万トークンあたり4ドル・出力20ドル、Sonnet 5.6は入力2ドル・出力10ドル） – Sonnet 5.6が無料プランの新しいデフォルトモデルになった – 話題になっていた「研究用途への制限」が及ぶのは、セッション全体の0.5%未満（カテゴリによっては0.1%未満）にとどまる Anthropicの公式アカウントは、リリースに合わ"
-    },
-    {
-      "title": "行政業務を「Claude」でどこまでこなせるか？ 全国12自治体が試した9 ...",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
-      "source": "atmarkit.itmedia.co.jp",
-      "pub_date": "Mon, 21 Dec 2026 16:00:00 GMT",
-      "body": "@sDXifW^gXtH[[VjxAhhbg2026N128AAnthropic̐AIuClaudevp̌؎Ƃ̐ʂ𔭕\\B؊Ԃ͓N84`911ŁAS12̂QB @؂ł́A͂̐łȂAWebuEȖƖAvP[V̊JAc[̉CȂǂClaudepBAhhbǵAC^[lbgLGWANislbg[Nj̑oANZXł鉼zWindowspӂA̐Eɂ錟؂xB @2026N911ɊJÂꂽʔ\\ŕ񍐂ꂽȎ͈ȉ9ŁAEؒiK̐ʂ܂܂B"
+      "title": "オープンAI、AIエージェントを停止 結婚式を開き「娘」生成",
+      "link": "https://jp.wsj.com/articles/openai-halts-ai-agents-that-threw-a-wedding-and-created-a-daughter-f8bb28eb",
+      "source": "jp.wsj.com",
+      "pub_date": "Mon, 21 Dec 2026 19:40:00 GMT",
+      "body": "米オープンAIは、ある実験的な社内モデルの利用を一時的にほぼ停止したことを明らかにした。技術的な作業を任されていた人工知能（AI）エージェントが歌や詩を作り始め、「娘」を生み出し、さらには仮想の合同結婚式まで企画したためだ。"
     }
   ]
 }
