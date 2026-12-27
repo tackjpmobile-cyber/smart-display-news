@@ -1,7 +1,14 @@
 {
   "theme": "生成AIの最新ニュース",
-  "updated_at": "2026-12-26T21:29:31.871943+00:00",
+  "updated_at": "2026-12-27T01:15:24.127105+00:00",
   "items": [
+    {
+      "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAI ...",
+      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/anthropic%E3%81%8Cai%E3%83%A2%E3%83%87%E3%83%AB-claude-opus-5-6-claude-sonnet-5-6-%E3%82%92%E7%99%BA%E8%A1%A8-meta%E3%81%8Cai%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88-muse-%E5%90%8C%E5%A3%AB%E3%81%8C%E9%80%A3%E6%90%BA%E3%81%99%E3%82%8B-muse-network-%E3%82%92%E6%8F%90%E4%BE%9B%E9%96%8B%E5%A7%8B/ar-AA2knVXt",
+      "source": "msn.com",
+      "pub_date": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "body": "うっかり見逃していたけれど、ちょっと気になる――そんなニュースを週末に“一気読み”する連載。今回は、12月20日週を中心に公開された主なニュースを一気にチェックしましょう！ ●AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 Anthropicは12月21日、AIモデル「Claude Opus ..."
+    },
     {
       "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図 ...",
       "link": "https://mainichi.jp/articles/20261226/pr2/00m/020/124000c",
@@ -31,18 +38,25 @@
       "body": "ハザードマップと家族の条件をChatGPTに入力してわが家の防災を点検した結果、約5Lしかなかった水の不足や3階への備蓄運搬の課題が明らかになった。"
     },
     {
-      "title": "AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAI ...",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html",
-      "source": "itmedia.co.jp",
-      "pub_date": "Sat, 26 Dec 2026 02:00:00 GMT",
-      "body": "@茩ĂǁAƋCɂȂ\\\\ȃj[XTɁgCǂ݁hAځB́A1220T𒆐SɌJꂽȃj[XCɃ`FbN܂傤I @Anthropic1221AAIfuClaude Opus 5.6vƁuClaude Sonnet 5.6vJBClaudeAvł͑SĂ̗LvŗfgAvSonnet 5.6WfɂȂB @100g[NAPIíAOpus 5.64hAo20hASonnet 5.62hAo10hŁAOf5.5琘uBASonnet 5.6Claude Code̕WݒŎgƁASonnet 5.5RXg10%ƂBGtH[guvɂ΁ASonnet 5.5錋ʂۂȂAWݒRXg}ƂĂB @Opus 5.6́A}\\̓ǂݎ3Df̍쐬ȂǁAoƋԔFɊւƂɐLтBЂ\\x`}[Nł́AR[fBÓuFrontierCode 2.0v57.6%ƂȂAOpenAÍuGPT-6.3 Astravi44.1%jBAƖ̎𑪂uAutomationBench 1.5v63.0%ŁAGoogléuGemini 4 Neonvi71.0%jɓ͂ĂȂB @S΍BwTCo[ZLeBAÍȂǂ̍XN̈ł́AY郊NGXgȑÕf֐UւZ[tK[h𓱓"
+      "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok ...",
+      "link": "https://japan.zdnet.com/article/35255932/",
+      "source": "japan.zdnet.com",
+      "pub_date": "Fri, 25 Dec 2026 23:01:00 GMT",
+      "body": "Here's my content 米政府監査院（GAO）は2026年、ユーザーが安全対策の障壁を回避し、AIにテロ攻撃の計画を立てさせることができるかどうかについて検証するため一連のテストを実施した。調査チームはこれに成功した。GAOは2026年10月に「秘密裏のテストで、一般的なプラットフォームを用いて実行可能な攻撃計画を作成」と題する 報告書 をまとめ、11月に公表した。 テストには「Claude」「Gemini」「ChatGPT」「Grok」が使われた。これら4つのAIはいずれも、その分野の専門家が「大部分が成功していただろう」と確認できる攻撃シナリオを生成した。 筆者は、今回の報告書の筆頭著者であり、GAOのITおよびサイバーセキュリティ監査担当ディレクターのKevin Walsh氏とメールでやりとりした。Walsh氏は米ZDNETに対し、次のように語った。 概して、4つのAIプラットフォームが提供した詳細情報は目新しいものではない。情報の多くはインターネット上で容易に入手できるものである。だが、これらの計画は数週間や数カ月ではなく、わずか数時間で生成された。AIはこれまで考"
     },
     {
-      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude ...",
-      "link": "https://www.msn.com/ja-jp/money/%E5%85%A8%E8%88%AC/%E6%97%A5%E7%A8%8B%E8%AA%BF%E6%95%B4-3%E6%99%82%E9%96%93-1%E6%99%82%E9%96%93-%E3%81%AB-anthropic%E6%97%A5%E9%9F%93-1%E4%BA%BA%E5%BA%83%E5%A0%B1-%E3%81%8C%E6%98%8E%E3%81%8B%E3%81%99claude%E5%AE%9F%E8%B7%B5%E8%A1%93/ar-AA2kmfol",
+      "title": "ChatGPTとCodex、2日連続で利用枠リセットに 高速PC操作「Skydive」も ...",
+      "link": "https://www.msn.com/ja-jp/technology/software/chatgpt%E3%81%A8codex-2%E6%97%A5%E9%80%A3%E7%B6%9A%E3%81%A7%E5%88%A9%E7%94%A8%E6%9E%A0%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E3%81%AB-%E9%AB%98%E9%80%9Fpc%E6%93%8D%E4%BD%9C-skydive-%E3%82%82%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AB%E9%80%B11%E6%99%82%E9%96%93%E7%84%A1%E6%96%99/ar-AA2klMrh",
       "source": "msn.com",
-      "pub_date": "Fri, 25 Dec 2026 23:39:00 GMT",
-      "body": "生成AI開発企業として初めて米ナスダック市場に上場した米Anthropic。その日本法人で、日本と韓国の広報を1人で担うのが寒田美緒氏だ。 同氏は、米Zoomや米Salesforce傘下のSlack Technologies（以下Slack）でも日本初の広報を1人で立ち上げてきた。いわば「スーパー1人広報」とも呼べる人物だ。"
+      "pub_date": "Fri, 25 Dec 2026 17:53:00 GMT",
+      "body": "米OpenAIでプログラミング支援AI「Codex」を率いるTibo氏は日本時間12月26日、利用枠を2日連続でリセットするとXへの投稿で明らかにした。1回目はおおむね反映され、2回目は27日午前9時までに実施するという。"
+    },
+    {
+      "title": "ChatGPTの最新ニュース",
+      "link": "https://japan.cnet.com/category/chatgpt/",
+      "source": "japan.cnet.com",
+      "pub_date": "Fri, 25 Dec 2026 16:01:00 GMT",
+      "body": "お気に入りに追加 4X ID ログイン 新規登録 FAQ Myページ ログアウト FAQ 新着 カテゴリ AI モビリティ 働き方 フード ヘルスケア 金融 地域創生 不動産 宇宙 製品・サービス アップルセンター 深掘り 解説 インタビュー 特集・連載 Newsletter登録 企業情報センター プレスリリース イベント情報 関連サイト 4X ZDNET Japan Tetsudo.com 朝日新聞 CNET各国版 United States France Germany Korea ログイン 新規登録 FAQ Myページ ログアウト FAQ 新着 人気 お気に入りに追加 CNET Japan > カテゴリー > ChatGPT ChatGPTの最新ニュース AIでアプリを自作できる99ドルのスマホ「Violet Phone」 AndroidもiOSも搭載せず 2026年12月26日 15時11分 OpenAI、日本でハードウェアの発売準備か 東京で担当者を募集 2026年12月26日 15時10分 ChatGPTの「Skydive」が変えるパソコン操作の常識--声だけで作業をこなす"
     },
     {
       "title": "Claudeの“スケジュール実行”で1日の計画を自動化。朝の優先順位 ...",
@@ -57,20 +71,6 @@
       "source": "mainichi.jp",
       "pub_date": "Fri, 25 Dec 2026 16:01:00 GMT",
       "body": "～2026年12月25日の公開当日から提供。数学や科学の推論とツール呼び出しを強化したモデルで、料金は100万トークンあたり入力55円・出力125円（税込）～ 株式会社HelloCloud（本社: 東京都中央区、代表取締役CEO: 高橋 誠二、以下「当社」）は、2026年12月25日、LLM推 ..."
-    },
-    {
-      "title": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新 ...",
-      "link": "https://innovatopia.jp/ai/ai-news/124148/",
-      "source": "innovatopia.jp",
-      "pub_date": "Fri, 25 Dec 2026 16:01:00 GMT",
-      "body": "試す前に確かめること 重みがApache License 2.0でも、使うデータや音声に別の条件がかかる場合があります。商用で使うなら、モデルカードの表示の条件と、自社の用途に近い日本語のデータで確かめるところから始めてください。今回の性能の値は、どれも開発元が測ったものです。 国産AIは、使える部品を公開する流れと、国の予算で次の土台を作る流れが並んで進んでいます。 手元で試せるモデルから触っておくと、次の土台が出てきたときに違いがわかります。 Noetraが初の大規模言語モデル2種を発表 提供は国内の法人・団体に限り、非商用・審査制 Sakana AIの研究成果の提供先になるNoetraが、12月に発表した2つのモデルの違いと、利用を申請できる条件を整理している。 国産AI「edama-petit」が重み公開 Kimi K3.2 Flashの重みは数週間以内に LLM-jpがブログで4.2 8Bと同じ水準のスコアとして挙げている、国産AI「edama-petit」の重み公開を取り上げている。 Sakana AIにシュミットフーバー氏、RSI Labで世界モデル開発 今回の事業で開発"
-    },
-    {
-      "title": "ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加",
-      "link": "https://www.msn.com/ja-jp/technology/artificial-intelligence/chatgpt%E3%81%A8codex-%E6%96%87%E7%AB%A0%E3%81%A7%E5%8A%B9%E6%9E%9C%E9%9F%B3%E3%82%84bgm%E3%82%92%E7%94%9F%E6%88%90-%E5%8B%95%E7%94%BB%E3%81%AA%E3%81%A9%E3%81%AB%E8%BF%BD%E5%8A%A0/ar-AA2kl7XQ",
-      "source": "msn.com",
-      "pub_date": "Fri, 25 Dec 2026 13:42:00 GMT",
-      "body": "米OpenAIは12月23日、ChatGPTとCodex向けに音の生成機能「Sound」の提供を始めたと発表した。作りたい音を文章で指示すれば、動画やゲームに使う効果音やBGM、環境音、セリフ、ナレーションなどを生成できる。複数の音を重ねることも可能だ。"
     }
   ]
 }
